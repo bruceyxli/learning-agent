@@ -417,3 +417,123 @@ Postnatal brain development follows a "build excess, then refine" strategy:
 - [ ] 基因组中97%的"暗物质"调控序列是如何被研究的？目前理解了多少？
 - [ ] 转录因子的组合如何决定特定细胞类型？是否存在一个"转录因子密码表"，类似于遗传密码表（codon table）？
 - [ ] 抑制性神经元为什么要切向迁移而不是径向迁移？这与它们的功能有什么关系？
+
+
+---
+
+## Slides 课件
+
+<details>
+<summary>点击展开 Lecture slides</summary>
+
+![Slide 01](images/lec10/slide-01.png)
+
+![Slide 02](images/lec10/slide-02.png)
+
+![Slide 03](images/lec10/slide-03.png)
+
+![Slide 04](images/lec10/slide-04.png)
+
+![Slide 05](images/lec10/slide-05.png)
+
+![Slide 06](images/lec10/slide-06.png)
+
+![Slide 07](images/lec10/slide-07.png)
+
+![Slide 08](images/lec10/slide-08.png)
+
+![Slide 09](images/lec10/slide-09.png)
+
+![Slide 10](images/lec10/slide-10.png)
+
+![Slide 11](images/lec10/slide-11.png)
+
+![Slide 12](images/lec10/slide-12.png)
+
+![Slide 13](images/lec10/slide-13.png)
+
+![Slide 14](images/lec10/slide-14.png)
+
+![Slide 15](images/lec10/slide-15.png)
+
+![Slide 16](images/lec10/slide-16.png)
+
+![Slide 17](images/lec10/slide-17.png)
+
+![Slide 18](images/lec10/slide-18.png)
+
+![Slide 19](images/lec10/slide-19.png)
+
+![Slide 20](images/lec10/slide-20.png)
+
+![Slide 21](images/lec10/slide-21.png)
+
+![Slide 22](images/lec10/slide-22.png)
+
+![Slide 23](images/lec10/slide-23.png)
+
+![Slide 24](images/lec10/slide-24.png)
+
+![Slide 25](images/lec10/slide-25.png)
+
+![Slide 26](images/lec10/slide-26.png)
+
+![Slide 27](images/lec10/slide-27.png)
+
+![Slide 28](images/lec10/slide-28.png)
+
+![Slide 29](images/lec10/slide-29.png)
+
+![Slide 30](images/lec10/slide-30.png)
+
+![Slide 31](images/lec10/slide-31.png)
+
+![Slide 32](images/lec10/slide-32.png)
+
+![Slide 33](images/lec10/slide-33.png)
+
+![Slide 34](images/lec10/slide-34.png)
+
+![Slide 35](images/lec10/slide-35.png)
+
+![Slide 36](images/lec10/slide-36.png)
+
+![Slide 37](images/lec10/slide-37.png)
+
+![Slide 38](images/lec10/slide-38.png)
+
+![Slide 39](images/lec10/slide-39.png)
+
+![Slide 40](images/lec10/slide-40.png)
+
+![Slide 41](images/lec10/slide-41.png)
+
+![Slide 42](images/lec10/slide-42.png)
+
+![Slide 43](images/lec10/slide-43.png)
+
+![Slide 44](images/lec10/slide-44.png)
+
+![Slide 45](images/lec10/slide-45.png)
+
+![Slide 46](images/lec10/slide-46.png)
+
+![Slide 47](images/lec10/slide-47.png)
+
+![Slide 48](images/lec10/slide-48.png)
+
+![Slide 49](images/lec10/slide-49.png)
+
+![Slide 50](images/lec10/slide-50.png)
+
+![Slide 51](images/lec10/slide-51.png)
+
+![Slide 52](images/lec10/slide-52.png)
+
+![Slide 53](images/lec10/slide-53.png)
+
+![Slide 54](images/lec10/slide-54.png)
+
+![Slide 55](images/lec10/slide-55.png)
+
+</details>

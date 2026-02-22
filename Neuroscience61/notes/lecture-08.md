@@ -624,3 +624,81 @@ These are the most fundamental terms in pharmacology:
 - [ ] Lecture 中提到的第二大挑战（设计脑部药物的另一个巨大挑战）是什么？教授没有详细说明。
 - [ ] 阿托品引起的幻觉为什么与迷幻药的幻觉体验如此不同？（下节课可能会涉及）
 - [ ] 如果一种毒素是极性的但分子量很小，有没有可能少量穿过 BBB？BBB 的"截止标准"是否只看极性而不看大小？
+
+
+---
+
+## Slides 课件
+
+<details>
+<summary>点击展开 Lecture slides</summary>
+
+![Slide 01](images/lec08/slide-01.png)
+
+![Slide 02](images/lec08/slide-02.png)
+
+![Slide 03](images/lec08/slide-03.png)
+
+![Slide 04](images/lec08/slide-04.png)
+
+![Slide 05](images/lec08/slide-05.png)
+
+![Slide 06](images/lec08/slide-06.png)
+
+![Slide 07](images/lec08/slide-07.png)
+
+![Slide 08](images/lec08/slide-08.png)
+
+![Slide 09](images/lec08/slide-09.png)
+
+![Slide 10](images/lec08/slide-10.png)
+
+![Slide 11](images/lec08/slide-11.png)
+
+![Slide 12](images/lec08/slide-12.png)
+
+![Slide 13](images/lec08/slide-13.png)
+
+![Slide 14](images/lec08/slide-14.png)
+
+![Slide 15](images/lec08/slide-15.png)
+
+![Slide 16](images/lec08/slide-16.png)
+
+![Slide 17](images/lec08/slide-17.png)
+
+![Slide 18](images/lec08/slide-18.png)
+
+![Slide 19](images/lec08/slide-19.png)
+
+![Slide 20](images/lec08/slide-20.png)
+
+![Slide 21](images/lec08/slide-21.png)
+
+![Slide 22](images/lec08/slide-22.png)
+
+![Slide 23](images/lec08/slide-23.png)
+
+![Slide 24](images/lec08/slide-24.png)
+
+![Slide 25](images/lec08/slide-25.png)
+
+![Slide 26](images/lec08/slide-26.png)
+
+![Slide 27](images/lec08/slide-27.png)
+
+![Slide 28](images/lec08/slide-28.png)
+
+![Slide 29](images/lec08/slide-29.png)
+
+![Slide 30](images/lec08/slide-30.png)
+
+![Slide 31](images/lec08/slide-31.png)
+
+![Slide 32](images/lec08/slide-32.png)
+
+![Slide 33](images/lec08/slide-33.png)
+
+![Slide 34](images/lec08/slide-34.png)
+
+</details>

@@ -29,6 +29,8 @@
 | 1 | Welcome & Introduction | [Slides](https://docs.google.com/presentation/d/1V-1mjL9RoAM5Q2_HUmc9sKMWCFd24DFJiBkt-FW7aSk/edit?usp=sharing) | 已完成 ✅ |
 | 2-3 | Lexical Analysis & Finite Automata | [Slides](https://docs.google.com/presentation/d/1CVPO8-oU8do8_uGzJ2is13GCdW0IR_ZS1WnUfapmRKQ/edit?usp=sharing) | 待学习 |
 | 4-5 | Introduction to Parsing | [Slides](https://docs.google.com/presentation/d/1rkB1Ma06VmzPqjy9N4pytL_NF5qYhqDDw1_HZxMizP8/edit?usp=sharing) | 待学习 |
+| 5-6 | Top-Down Parsing | [Slides](https://docs.google.com/presentation/d/1fXKORylHGp3jj72U7WaFHI6dpUKKF2SaDLdC4uq5I8U/edit?usp=sharing) | 待学习 |
+| 7-8 | Bottom-Up Parsing, LR Parsing, Parser Generators | [Slides](https://docs.google.com/presentation/d/1xJ7wjpnq4vJ032Jq9hK1WPTYBKF-4Ux51Bcqc_lwrRo/edit?usp=sharing) | 待学习 |
 | ... | 更多内容待更新 | - | - |
 
 ## 资源链接 Resources
@@ -50,4 +52,4 @@
 
 ---
 
-*上次更新: 2026-02-03*
+*上次更新: 2026-02-21*

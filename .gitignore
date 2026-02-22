@@ -11,3 +11,7 @@ desktop.ini
 *.swp
 *~
 nul
+
+# Large binary files
+**/notes/images/
+**/materials/slides/*.pdf

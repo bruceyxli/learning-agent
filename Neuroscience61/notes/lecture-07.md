@@ -867,3 +867,95 @@ All anti-epileptic drugs achieve the same endpoint through one of these mechanis
 - `[[Lecture 6]]` SSRI → 血清素合成路径（色氨酸 → 5-HT）提供了 SSRI 靶标的上下文
 - `[[AI/深度学习]]` 负反馈环路 ←→ 控制理论中的 PID 控制器
 - `[[AI/深度学习]]` 正反馈失控 ←→ 训练中的梯度爆炸 (gradient explosion)
+
+
+---
+
+## Slides 课件
+
+<details>
+<summary>点击展开 Lecture slides</summary>
+
+![Slide 01](images/lec07/slide-01.png)
+
+![Slide 02](images/lec07/slide-02.png)
+
+![Slide 03](images/lec07/slide-03.png)
+
+![Slide 04](images/lec07/slide-04.png)
+
+![Slide 05](images/lec07/slide-05.png)
+
+![Slide 06](images/lec07/slide-06.png)
+
+![Slide 07](images/lec07/slide-07.png)
+
+![Slide 08](images/lec07/slide-08.png)
+
+![Slide 09](images/lec07/slide-09.png)
+
+![Slide 10](images/lec07/slide-10.png)
+
+![Slide 11](images/lec07/slide-11.png)
+
+![Slide 12](images/lec07/slide-12.png)
+
+![Slide 13](images/lec07/slide-13.png)
+
+![Slide 14](images/lec07/slide-14.png)
+
+![Slide 15](images/lec07/slide-15.png)
+
+![Slide 16](images/lec07/slide-16.png)
+
+![Slide 17](images/lec07/slide-17.png)
+
+![Slide 18](images/lec07/slide-18.png)
+
+![Slide 19](images/lec07/slide-19.png)
+
+![Slide 20](images/lec07/slide-20.png)
+
+![Slide 21](images/lec07/slide-21.png)
+
+![Slide 22](images/lec07/slide-22.png)
+
+![Slide 23](images/lec07/slide-23.png)
+
+![Slide 24](images/lec07/slide-24.png)
+
+![Slide 25](images/lec07/slide-25.png)
+
+![Slide 26](images/lec07/slide-26.png)
+
+![Slide 27](images/lec07/slide-27.png)
+
+![Slide 28](images/lec07/slide-28.png)
+
+![Slide 29](images/lec07/slide-29.png)
+
+![Slide 30](images/lec07/slide-30.png)
+
+![Slide 31](images/lec07/slide-31.png)
+
+![Slide 32](images/lec07/slide-32.png)
+
+![Slide 33](images/lec07/slide-33.png)
+
+![Slide 34](images/lec07/slide-34.png)
+
+![Slide 35](images/lec07/slide-35.png)
+
+![Slide 36](images/lec07/slide-36.png)
+
+![Slide 37](images/lec07/slide-37.png)
+
+![Slide 38](images/lec07/slide-38.png)
+
+![Slide 39](images/lec07/slide-39.png)
+
+![Slide 40](images/lec07/slide-40.png)
+
+![Slide 41](images/lec07/slide-41.png)
+
+</details>

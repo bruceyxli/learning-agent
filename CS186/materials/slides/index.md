@@ -1,7 +1,7 @@
 # CS186 Slides 课件索引
 
 > 课程官网: https://cs186berkeley.net/
-> 最后更新: 2026-02-09
+> 最后更新: 2026-02-21
 
 ---
 
@@ -39,8 +39,15 @@
 - **本地文件**: [lec06-tree-index-ext-costs.pdf](lec06-tree-index-ext-costs.pdf)
 - **获取日期**: 2026-02-09
 
-### Lecture 7: Buffer Management
-- **Slides**: TBD
+### Lecture 7: Spatial Indexes ✅
+- **本地文件**: [lec07-spatial-indexes.pdf](lec07-spatial-indexes.pdf)
+- **在线链接**: [Google Drive](https://drive.google.com/file/d/1yu-SrPjnZ8ZXaRXpjKx0AX-rcH8Dq4Kv/view?usp=sharing)
+- **获取日期**: 2026-02-21
+
+### Lecture 8: Buffer Management ✅
+- **本地文件**: [lec08-buffer-management.pdf](lec08-buffer-management.pdf)
+- **在线链接**: [Google Drive](https://drive.google.com/file/d/1O_rRZZDKWce5cw2dN3pOL2F_ZpKma5OY/view?usp=sharing)
+- **获取日期**: 2026-02-21
 
 ---
 
@@ -75,3 +82,5 @@
 | lec04-b-plus-trees-i.pdf | 4.9 MB | Lecture 4 |
 | lec05-b-tree-indexes.pdf | - | Lecture 5 |
 | lec06-tree-index-ext-costs.pdf | - | Lecture 6 |
+| lec07-spatial-indexes.pdf | - | Lecture 7 |
+| lec08-buffer-management.pdf | - | Lecture 8 |
