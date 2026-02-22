@@ -38,6 +38,30 @@
 - **Topics**: Synaptic transmission, pyramidal neurons, neural circuits
 - **获取日期**: 2026-02-05
 
+### Lecture 7: Neurotransmitter Systems & Autonomic Nervous System
+- **Slides**: [lecture-07.pdf](lecture-07.pdf)
+- **Transcript**: [lecture-07.txt](../transcripts/lecture-07.txt)
+- **Topics**: ANS (sympathetic/parasympathetic/enteric), homeostasis, baroreceptor reflex, neuromodulatory systems (ACh, serotonin, dopamine, norepinephrine), peptide neurotransmitters, epilepsy
+- **获取日期**: 2026-02-21
+
+### Lecture 8: Pharmacology I - Drugs & Blood-Brain Barrier
+- **Slides**: [lecture-08.pdf](lecture-08.pdf)
+- **Transcript**: [lecture-08.txt](../transcripts/lecture-08.txt)
+- **Topics**: Pharmacon, therapeutic index, BBB, TTX, saxitoxin, local anesthetics, ACh receptors (nicotinic/muscarinic), agonists/antagonists, caffeine, nicotine
+- **获取日期**: 2026-02-21
+
+### Lecture 9: Pharmacology II - Sedatives, Stimulants, Opioids & Cannabinoids
+- **Slides**: [lecture-09.pdf](lecture-09.pdf)
+- **Transcript**: [lecture-09.txt](../transcripts/lecture-09.txt)
+- **Topics**: Ethanol, barbiturates, benzodiazepines, GABA allosteric modulation, cocaine (DAT blocker), amphetamine/meth (transporter reversal), opioids (morphine/heroin/fentanyl), naloxone/Narcan, THC/cannabinoids, endocannabinoid retrograde transmission
+- **获取日期**: 2026-02-21
+
+### Lecture 10: Brain Development
+- **Slides**: [lecture-10.pdf](lecture-10.pdf)
+- **Transcript**: [lecture-10.txt](../transcripts/lecture-10.txt)
+- **Topics**: Synaptic plasticity, embryonic development, neural tube, genome/transcription factors, neural progenitor cells, growth cones, cytoskeleton, Sperry's chemoaffinity hypothesis, nerve growth factors, synaptogenesis, myelination
+- **获取日期**: 2026-02-21
+
 ## Sections
 
 ### Section 1
@@ -45,3 +69,14 @@
 
 ### Section 2
 - **Slides**: [section-02.pdf](section-02.pdf)
+
+### Section 3
+- **Slides**: [section-03.pdf](section-03.pdf)
+
+### Section 4
+- **Slides**: [section-04.pdf](section-04.pdf)
+
+## Practice Exams
+- [2023 Midterm 1](../readings/practice-exams/2023 Midterm 1.pdf) | [Key](../readings/practice-exams/2023 Midterm 1 key.pdf)
+- [2024 Midterm 1](../readings/practice-exams/2024 Midterm 1.pdf) | [Key](../readings/practice-exams/2024 Midterm 1 Key.pdf)
+- [2025 Midterm 1](../readings/practice-exams/2025 Midterm 1.pdf) | [Key](../readings/practice-exams/2025 Midterm 1 key .pdf)
