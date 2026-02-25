@@ -9,6 +9,10 @@ This lecture traces the historical journey from the abstract concept of the "gen
 
 ### 1. Heredity and the Abstract Gene / 遗传与抽象的"基因"概念
 
+> 📑 **Slides 2-3**
+> ![Slide 2](images/lec04/slide-02.png)
+> ![Slide 3](images/lec04/slide-03.png)
+
 **中文解释**：
 人类几千年前就知道"遗传"这回事——小孩长得像父母，兄弟姐妹之间长得相似，人们也一直在做选育（selective breeding），比如把最温顺的狼慢慢培育成了狗。但在100多年前，没人知道遗传到底是怎么发生的。"基因（gene）"这个词来自"genesis"（起源），意思是"遗传的单位"——能把某个生物特征从上一代传给下一代的东西。但最初，基因只是一个抽象概念，没有人知道它到底是什么物质。
 
@@ -24,6 +28,11 @@ The professor used wolves-to-dogs as an example: you selectively breed the most 
 
 ### 2. Mendel's Pea Experiments / 孟德尔的豌豆实验
 
+> 📑 **Slides 4-6**
+> ![Slide 4](images/lec04/slide-04.png)
+> ![Slide 5](images/lec04/slide-05.png)
+> ![Slide 6](images/lec04/slide-06.png)
+
 **中文解释**：
 格雷戈尔·孟德尔（Gregor Mendel）是一位修道士，他用豌豆做了大量杂交实验。他发现豌豆有很多可观察的特征（phenotypes，表现型），比如种子是圆的还是皱的，颜色是黄的还是绿的。关键发现是：这些特征以有规律的方式传递给后代，并且不同特征之间可以"独立分离"（segregate independently）——比如黄色并不一定和高茎绑定在一起。孟德尔推测一定有某种"物质"在介导这种有规律的遗传传递，但他不知道那个物质是什么。孟德尔的工作在他去世几十年后才被重新发现。
 
@@ -38,6 +47,12 @@ Think of it like shuffling a deck of cards: each trait (color, shape, height) is
 ---
 
 ### 3. Physicists Turn to Biology / 物理学家转向生物学
+
+> 📑 **Slides 7-11, 18-19**
+> ![Slide 7](images/lec04/slide-07.png)
+> ![Slide 9](images/lec04/slide-09.png)
+> ![Slide 18](images/lec04/slide-18.png)
+> ![Slide 19](images/lec04/slide-19.png)
 
 **中文解释**：
 20世纪初，物理学经历了量子力学和相对论的革命，物理学家们好奇：生物学是否也需要全新的物理定律才能理解？尼尔斯·玻尔（Niels Bohr）在1932年的演讲中暗示，也许我们永远无法完全理解生命——就像量子力学中的不确定性原理一样，观察生物本身就会破坏它。薛定谔（Erwin Schrodinger）写了《生命是什么？》，更激进地提出也许需要发现全新的物理定律来理解遗传。马克斯·德尔布吕克（Max Delbruck）受到启发，从原子物理学转入生物学，用最简单还原主义的方法来研究基因的物质本质。教授在这里做了一个类比：就像当时他们觉得遗传不可理解一样，今天我们觉得"意识"不可理解——但也许未来揭开谜底后，它也会像DNA一样优雅简单。
@@ -56,6 +71,11 @@ The professor highlighted the irony: Schrodinger predicted biology would need re
 
 ### 4. Women Passed Over in Science / 科学史中被忽视的女性科学家
 
+> 📑 **Slides 8, 13, 36**
+> ![Slide 8](images/lec04/slide-08.png)
+> ![Slide 13](images/lec04/slide-13.png)
+> ![Slide 36](images/lec04/slide-36.png)
+
 **中文解释**：
 教授在讲座中多次提到女性科学家未获得应有认可的问题。莉泽·迈特纳（Lise Meitner）发现了核裂变（nuclear fission），做了所有理论工作，但诺贝尔奖只给了她的合作者奥托·哈恩（Otto Hahn）。玛莎·蔡斯（Martha Chase）和赫尔希一起做了经典的搅拌机实验，但诺贝尔奖只给了赫尔希。罗莎琳德·富兰克林（Rosalind Franklin）拍出了关键的DNA X射线衍射照片，但诺贝尔奖只给了沃森和克里克。这是一个贯穿整个讲座的主题。
 
@@ -71,6 +91,11 @@ At the famous 1927 Solvay Conference photo shown in lecture, Marie Curie — the
 
 ### 5. Model Organisms and Bacteriophage / 模式生物与噬菌体
 
+> 📑 **Slides 22-26**
+> ![Slide 23](images/lec04/slide-23.png)
+> ![Slide 25](images/lec04/slide-25.png)
+> ![Slide 26](images/lec04/slide-26.png)
+
 **中文解释**：
 模式生物（model organism）是因为某些特性特别适合科学研究的物种。德尔布吕克提出：要研究基因的物质本质，应该用最简单的"生命形式"——噬菌体（bacteriophage），也就是感染细菌的病毒。噬菌体极其简单，只由两种东西组成：**蛋白质（protein）**和**DNA（或RNA）**。它长得像一个外星小机器人，有"腿"附着在细菌表面，有一个"头部"（capsid，衣壳）装着遗传物质，还有一个像注射器一样的结构把遗传物质注入细菌内部。注入后，细菌就开始复制出更多病毒，最后细菌裂解（burst），释放出大量新病毒。
 
@@ -85,6 +110,12 @@ The professor described the phage as a "scary little robot" with legs and a syri
 ---
 
 ### 6. The Hershey-Chase Experiment / 赫尔希-蔡斯实验（搅拌机实验）
+
+> 📑 **Slides 29-32**
+> ![Slide 29](images/lec04/slide-29.png)
+> ![Slide 30](images/lec04/slide-30.png)
+> ![Slide 31](images/lec04/slide-31.png)
+> ![Slide 32](images/lec04/slide-32.png)
 
 **中文解释**：
 这是证明DNA（而非蛋白质）是遗传物质的经典实验。当时大家都认为蛋白质才是遗传物质，因为蛋白质有20种氨基酸，结构复杂多样；而DNA只有4种核苷酸（A、G、C、T），看起来太"笨"了，不可能承载如此丰富的遗传信息。
@@ -113,6 +144,9 @@ Think of it like a spy delivering a secret message. The spy (phage) arrives in a
 
 ### 7. Avery's Transformation Experiment / 艾弗里的转化实验
 
+> 📑 **Slide 28**
+> ![Slide 28](images/lec04/slide-28.png)
+
 **中文解释**：
 在赫尔希-蔡斯之前，奥斯瓦尔德·艾弗里（Oswald Avery）在洛克菲勒大学就已经用另一种方法暗示了DNA是遗传物质。他发现可以把一种细菌"转化"成另一种（改变其特性），而当他用能降解DNA的酶把DNA切碎后，转化能力就消失了——说明DNA是关键物质。但他的方法是"破坏"法（用酶分别破坏DNA或蛋白质看哪个影响遗传），和赫尔希-蔡斯的"追踪"法不同。遗憾的是，当时大多数人不相信他的结论，认为他的实验有问题。
 
@@ -127,6 +161,12 @@ Avery's approach was like a process of elimination: if you have a box with two i
 ---
 
 ### 8. Structure of DNA: The Double Helix / DNA的结构：双螺旋
+
+> 📑 **Slides 34-38**
+> ![Slide 34](images/lec04/slide-34.png)
+> ![Slide 36](images/lec04/slide-36.png)
+> ![Slide 37](images/lec04/slide-37.png)
+> ![Slide 38](images/lec04/slide-38.png)
 
 **中文解释**：
 在确定DNA是遗传物质后，下一个问题是：DNA长什么样？沃森（Watson）和克里克（Crick）结合了几个关键线索来建立模型：
@@ -157,6 +197,9 @@ The professor described it as a spiral staircase: the sugar-phosphate backbones 
 
 ### 9. DNA Replication: The Copying Mechanism / DNA复制：优雅的拷贝机制
 
+> 📑 **Slide 39**
+> ![Slide 39](images/lec04/slide-39.png)
+
 **中文解释**：
 沃森和克里克意识到，双螺旋结构本身就暗示了一种拷贝机制。因为A只配T、G只配C，所以如果你把双链拆开成两条单链，每条单链上已经包含了重建另一条链的全部信息。
 
@@ -185,6 +228,10 @@ The professor compared it to an elegant zipper: unzip DNA down the middle, and e
 
 ### 10. The Genetic Code / 遗传密码
 
+> 📑 **Slides 40-41**
+> ![Slide 40](images/lec04/slide-40.png)
+> ![Slide 41](images/lec04/slide-41.png)
+
 **中文解释**：
 知道DNA是遗传物质、知道它的结构之后，下一个大问题是：怎么从一串A、G、C、T变成蛋白质？人体大部分（除了水和骨骼）都是蛋白质，蛋白质由20种氨基酸组成。如何用4个字母编码20种东西？
 
@@ -210,6 +257,9 @@ Think of it like Morse code: you have just two symbols (dot and dash), but by co
 ---
 
 ### 11. The Central Dogma of Molecular Biology / 分子生物学的中心法则
+
+> 📑 **Slide 42**
+> ![Slide 42](images/lec04/slide-42.png)
 
 **中文解释**：
 中心法则描述了遗传信息的流动方向：**DNA → RNA → 蛋白质**。
@@ -238,6 +288,10 @@ The professor compared the ribosome to a typewriter: mRNA is the manuscript bein
 
 ### 12. DNA, Mutation, and Evolution / DNA、突变与进化
 
+> 📑 **Slides 43-44**
+> ![Slide 43](images/lec04/slide-43.png)
+> ![Slide 44](images/lec04/slide-44.png)
+
 **中文解释**：
 现在我们可以把达尔文的理论和分子生物学完美结合。达尔文说进化需要"变异"和"自然选择"，但他不知道变异从哪来。现在我们知道了：变异来自**DNA突变（mutation）**——DNA复制过程中偶尔出现的随机错误。
 
@@ -263,6 +317,10 @@ The professor used giraffes as an analogy for evolution: an ancestor that looked
 
 ### 13. Neurons and DNA Replication / 神经元与DNA复制
 
+> 📑 **Slides 39, 45**
+> ![Slide 39](images/lec04/slide-39.png)
+> ![Slide 45](images/lec04/slide-45.png)
+
 **中文解释**：
 一个学生问了一个好问题：神经元需要复制DNA吗？答案是：**成年大脑中的绝大多数神经元不再分裂**，所以它们不需要复制DNA。神经元的结构非常复杂（有树突和轴突），要分裂的话需要先收回所有突起、变成球形、复制DNA、分裂成两个细胞——这在大脑中基本不会发生。
 
@@ -281,6 +339,10 @@ Think of neurons as retired workers who keep doing their specialized job (proces
 ---
 
 ### 14. Relevance to Neuroscience / 与神经科学的关联
+
+> 📑 **Slides 45-46**
+> ![Slide 45](images/lec04/slide-45.png)
+> ![Slide 46](images/lec04/slide-46.png)
 
 **中文解释**：
 为什么在神经科学课程中讲分子生物学？因为神经系统中所有关键的蛋白质——离子通道（ion channels）、神经递质受体（neurotransmitter receptors）、引导轴突生长的发育分子——都编码在DNA中。理解了DNA→RNA→蛋白质的中心法则，就理解了这些神经蛋白质是怎么来的。而且，进化论+分子生物学解释了我们如何获得了这个不可思议的大脑——通过数百万年的变异和自然选择。

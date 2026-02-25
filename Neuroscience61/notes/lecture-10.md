@@ -16,6 +16,11 @@ This lecture covers the complete arc of brain development from fertilized egg to
 
 ### 1. Synaptic Plasticity / 突触可塑性
 
+> 📑 **Slides 2-4**
+> ![Slide 2](images/lec10/slide-02.png)
+> ![Slide 3](images/lec10/slide-03.png)
+> ![Slide 4](images/lec10/slide-04.png)
+
 **中文解释**：
 突触可塑性（synaptic plasticity）是指突触在环境刺激下改变其连接强度的能力。"可塑性"意味着"可以改变"。你大脑中的每一段记忆——无论是你今天早餐吃了什么，还是十年前上过的学校——都必须以某种物理方式编码在突触的权重（weights）中。没有魔法，必须有生化层面的实际变化。
 
@@ -38,6 +43,12 @@ Synaptic plasticity is the capacity for synaptic connections to change their str
 ---
 
 ### 2. Embryonic Brain Development Timeline / 胚胎大脑发育时间线
+
+> 📑 **Slides 5-9**
+> ![Slide 5](images/lec10/slide-05.png)
+> ![Slide 6](images/lec10/slide-06.png)
+> ![Slide 7](images/lec10/slide-07.png)
+> ![Slide 9](images/lec10/slide-09.png)
 
 **中文解释**：
 大脑发育从受精（day 0）开始，遵循一个极其精密的遗传程序：
@@ -63,6 +74,9 @@ Brain development follows a precise genetic program from conception. By day 0, t
 
 ### 3. Brain vs Body Development: Humans vs Other Mammals / 人类与其他哺乳动物的大脑-身体发育对比
 
+> 📑 **Slide 53**
+> ![Slide 53](images/lec10/slide-53.png)
+
 **中文解释**：
 不同物种在出生时大脑的成熟程度差异巨大，这反映了进化压力的不同：
 
@@ -82,6 +96,11 @@ The maturity of the brain at birth varies dramatically across species, reflectin
 ---
 
 ### 4. Human Genome Basics / 人类基因组基础
+
+> 📑 **Slides 11-13**
+> ![Slide 11](images/lec10/slide-11.png)
+> ![Slide 12](images/lec10/slide-12.png)
+> ![Slide 13](images/lec10/slide-13.png)
 
 **中文解释**：
 人类基因组于约27年前被测序完成，关键数据如下：
@@ -110,6 +129,10 @@ The human genome contains approximately 3 billion base pairs (A, C, T, G) in eve
 
 ### 5. Transcription Factors / 转录因子
 
+> 📑 **Slides 15-16**
+> ![Slide 15](images/lec10/slide-15.png)
+> ![Slide 16](images/lec10/slide-16.png)
+
 **中文解释**：
 转录因子（transcription factors）是控制基因表达的关键蛋白质。它们与 DNA 结合，决定 RNA 聚合酶（RNA polymerase）能否以及在多大程度上结合 DNA 并制造 mRNA。
 
@@ -134,6 +157,11 @@ Transcription factors are proteins that bind to DNA and control gene expression.
 
 ### 6. Neural Development Steps: From Stem Cell to Neuron / 神经发育步骤：从干细胞到神经元
 
+> 📑 **Slides 17-19**
+> ![Slide 17](images/lec10/slide-17.png)
+> ![Slide 18](images/lec10/slide-18.png)
+> ![Slide 19](images/lec10/slide-19.png)
+
 **中文解释**：
 神经发育遵循一条清晰的分化路径：
 
@@ -156,6 +184,9 @@ Neural development follows a clear differentiation pathway: (1) **Pluripotent st
 
 ### 7. Cell Migration / 细胞迁移
 
+> 📑 **Slide 19**
+> ![Slide 19](images/lec10/slide-19.png)
+
 **中文解释**：
 在胚胎发育过程中，新生的神经元并不都留在它们诞生的位置，而是需要迁移到大脑中正确的位置才能开始形成突触连接：
 
@@ -175,6 +206,11 @@ Newly born neurons must migrate from their birthplace to their final position in
 ---
 
 ### 8. Growth Cones / 生长锥
+
+> 📑 **Slides 20, 29, 46**
+> ![Slide 20](images/lec10/slide-20.png)
+> ![Slide 29](images/lec10/slide-29.png)
+> ![Slide 46](images/lec10/slide-46.png)
 
 **中文解释**：
 生长锥（growth cone）是由 Santiago Ramon y Cajal（卡哈尔）在1890年代研究鸡胚胎时发现的。他使用高尔基染色法（Golgi stain）在发育中的鸡胚神经系统中看到了这些结构。
@@ -200,6 +236,14 @@ Growth cones were discovered by Santiago Ramon y Cajal in the 1890s while perfor
 ---
 
 ### 9. Cytoskeleton: Microtubules and Actin / 细胞骨架：微管与肌动蛋白
+
+> 📑 **Slides 21-24, 27, 47-48**
+> ![Slide 21](images/lec10/slide-21.png)
+> ![Slide 22](images/lec10/slide-22.png)
+> ![Slide 24](images/lec10/slide-24.png)
+> ![Slide 27](images/lec10/slide-27.png)
+> ![Slide 47](images/lec10/slide-47.png)
+> ![Slide 48](images/lec10/slide-48.png)
 
 **中文解释**：
 每个细胞（不仅是神经元）都有一个**细胞骨架（cytoskeleton）**，由两种主要结构蛋白组成：
@@ -235,6 +279,13 @@ Both are **polymers of protein monomers** (polymers of polymers). Growth occurs 
 ---
 
 ### 10. Sperry's Experiment & the Chemoaffinity Hypothesis / Sperry 实验与化学亲和假说
+
+> 📑 **Slides 30, 34, 36-41**
+> ![Slide 30](images/lec10/slide-30.png)
+> ![Slide 34](images/lec10/slide-34.png)
+> ![Slide 38](images/lec10/slide-38.png)
+> ![Slide 40](images/lec10/slide-40.png)
+> ![Slide 41](images/lec10/slide-41.png)
 
 **中文解释**：
 这是**发育神经科学中最经典的实验**，也是整个神经科学中最重要的实验之一。
@@ -287,6 +338,11 @@ This led to the **chemoaffinity hypothesis**: chemical gradients in the developi
 
 ### 11. Nerve Growth Factors / Neurotrophins / 神经生长因子 / 神经营养因子
 
+> 📑 **Slides 42-44**
+> ![Slide 42](images/lec10/slide-42.png)
+> ![Slide 43](images/lec10/slide-43.png)
+> ![Slide 44](images/lec10/slide-44.png)
+
 **中文解释**：
 神经生长因子（nerve growth factors）又称神经营养因子（neurotrophins），是由各种来源（胶质细胞、神经元等）分泌到细胞外空间的蛋白质。它们有两大功能：
 
@@ -310,6 +366,11 @@ Nerve growth factors (neurotrophins) are secreted proteins produced by glial cel
 ---
 
 ### 12. Guidance Cues: Four Types / 引导信号的四种类型
+
+> 📑 **Slides 45, 48-49**
+> ![Slide 45](images/lec10/slide-45.png)
+> ![Slide 48](images/lec10/slide-48.png)
+> ![Slide 49](images/lec10/slide-49.png)
 
 **中文解释**：
 轴突在三维空间中导航时，受到四种类型的引导信号影响：
@@ -340,6 +401,12 @@ Filopodia have receptors that bind ligands (lock-and-key mechanism) — not for 
 ---
 
 ### 13. Synaptogenesis & Postnatal Development / 突触发生与出生后发育
+
+> 📑 **Slides 51-54**
+> ![Slide 51](images/lec10/slide-51.png)
+> ![Slide 52](images/lec10/slide-52.png)
+> ![Slide 53](images/lec10/slide-53.png)
+> ![Slide 54](images/lec10/slide-54.png)
 
 **中文解释**：
 出生后的大脑发育是一个"先大量制造，再精简优化"的过程：

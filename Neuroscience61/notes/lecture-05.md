@@ -9,6 +9,11 @@
 
 ### 1. Neurons as Signaling Devices / 神经元是信号装置
 
+> 📑 **Slides 2, 4, 6**
+> ![Slide 2](images/lec05/slide-02.png)
+> ![Slide 4](images/lec05/slide-04.png)
+> ![Slide 6](images/lec05/slide-06.png)
+
 **中文解释**：
 神经元不是简单的"电线"——它们不仅仅是中继（relay）信号，而是**转换（transform）**信息。不同类型的神经元接收完全不同形式的输入，但最终都将其转化为电信号输出。视网膜神经元把光转化为电信号；皮肤感觉神经元把机械力转化为电信号；大脑中的神经元则把其他神经元的输入转化为新的神经输出。这种"转换"本质上就是**计算（computation）**。神经元的主要输出信号是**动作电位（action potential）**，它是全或无（all-or-none）的——要么完整发射，要么不发射，没有"半个"动作电位。
 
@@ -23,6 +28,11 @@ Neurons are NOT simple wires that passively relay signals. They **transform** in
 ---
 
 ### 2. Membrane Potential / 膜电位
+
+> 📑 **Slides 5, 7-8**
+> ![Slide 5](images/lec05/slide-05.png)
+> ![Slide 7](images/lec05/slide-07.png)
+> ![Slide 8](images/lec05/slide-08.png)
 
 **中文解释**：
 膜电位（Vm）是细胞膜内外的**电压差**，定义为 Vm = Vout - Vin。测量时需要两个电极：一个插入细胞内，一个放在细胞外（作为参考电极）。在电极刺入细胞之前，两个电极都在细胞外液中，电压差为 0 mV。一旦电极刺入细胞，电压计立刻跳到大约 **-60 到 -80 mV**。负值说明细胞内部相对于外部带有多余的负电荷。注意：电压**永远是相对值**，不是绝对值——我们把细胞外定义为 0，所有电压都是相对于这个参考点。
@@ -39,6 +49,11 @@ Membrane potential (Vm) is the voltage difference across the cell membrane, defi
 
 ### 3. Ionic Concentration Gradients / 离子浓度梯度
 
+> 📑 **Slides 9, 24-25**
+> ![Slide 9](images/lec05/slide-09.png)
+> ![Slide 24](images/lec05/slide-24.png)
+> ![Slide 25](images/lec05/slide-25.png)
+
 **中文解释**：
 神经元内外的离子分布极不均匀，这种不均匀是一切电信号的基础。细胞**外**液高浓度的离子有三种：Na+（钠，~140 mM）、Cl-（氯）、Ca2+（钙）。这三种在外面浓度高，成分类似海水（食盐水）。细胞**内**液只有一种离子浓度高——**K+（钾）**，它是唯一一个内高外低的离子。
 
@@ -53,6 +68,9 @@ There is a highly asymmetric distribution of ions across the neuronal membrane, 
 ---
 
 ### 4. Na+/K+ ATPase Pump / 钠钾泵
+
+> 📑 **Slide 11**
+> ![Slide 11](images/lec05/slide-11.png)
 
 **中文解释**：
 钠钾泵是一种嵌在细胞膜上的**蛋白质机器**，它利用 ATP 的能量**逆浓度梯度**运输离子：每消耗 1 个 ATP，将 **3 个 Na+ 泵出**细胞、**2 个 K+ 泵入**细胞。它就是维持离子浓度梯度的"发电机"。没有它，扩散作用（diffusion）会让内外离子浓度趋于平衡，电信号就无法产生。这个泵消耗你每日总能量的约 **10%**！药物**乌本苷（ouabain）**可以阻断钠钾泵——一旦被阻断，离子梯度崩溃，膜电位归零，细胞死亡。
@@ -94,6 +112,12 @@ print(pump.pump_cycle())
 
 ### 5. How Chemical Gradients Create Resting Potential / 化学梯度如何产生静息电位
 
+> 📑 **Slides 15-18**
+> ![Slide 15](images/lec05/slide-15.png)
+> ![Slide 16](images/lec05/slide-16.png)
+> ![Slide 17](images/lec05/slide-17.png)
+> ![Slide 18](images/lec05/slide-18.png)
+
 **中文解释**：
 这是本节课**最难理解**的概念。关键在于理解三个要素的配合：(1) 浓度梯度，(2) 半透膜（semipermeable membrane），(3) 两种力的平衡。
 
@@ -118,6 +142,11 @@ When the outward chemical force exactly equals the inward electrical force, ther
 ---
 
 ### 6. Ion Channels vs Pumps / 离子通道 vs 泵
+
+> 📑 **Slides 21-23**
+> ![Slide 21](images/lec05/slide-21.png)
+> ![Slide 22](images/lec05/slide-22.png)
+> ![Slide 23](images/lec05/slide-23.png)
 
 **中文解释**：
 离子通道和离子泵都是嵌在细胞膜上的蛋白质，但工作方式截然不同：
@@ -159,6 +188,10 @@ Ion channels also have a critical property: **gating**. Different channel types 
 
 ### 7. Depolarization & Hyperpolarization / 去极化与超极化
 
+> 📑 **Slides 26, 44**
+> ![Slide 26](images/lec05/slide-26.png)
+> ![Slide 44](images/lec05/slide-44.png)
+
 **中文解释**：
 膜电位的变化方向有两种名称：
 
@@ -183,6 +216,12 @@ Changes in membrane potential have two named directions:
 ---
 
 ### 8. Action Potential Mechanism / 动作电位机制
+
+> 📑 **Slides 29-30, 35, 39**
+> ![Slide 29](images/lec05/slide-29.png)
+> ![Slide 30](images/lec05/slide-30.png)
+> ![Slide 35](images/lec05/slide-35.png)
+> ![Slide 39](images/lec05/slide-39.png)
 
 **中文解释**：
 动作电位是神经元最重要的输出信号，由 **Hodgkin & Huxley** 在 1939 年利用**枪乌贼巨轴突（squid giant axon）** 首次记录到。他们选择枪乌贼是因为它的逃跑反射轴突直径达 **0.5-1 mm**，足够大到可以插入电极进行细胞内记录。
@@ -249,6 +288,10 @@ action_potential_phases()
 
 ### 9. Refractory Period / 不应期
 
+> 📑 **Slides 41, 43**
+> ![Slide 41](images/lec05/slide-41.png)
+> ![Slide 43](images/lec05/slide-43.png)
+
 **中文解释**：
 动作电位发射后的约 **1-2 毫秒** 内，神经元**绝对无法再次发射**——这就是**不应期（refractory period）**。原因是 Na+ 通道处于**失活状态（inactivated state）**——球链堵住了通道口，即使膜电位再次达到阈值，通道也打不开。Na+ 通道必须先回到关闭状态（closed state），然后才能被重新激活。
 
@@ -279,6 +322,12 @@ Action potential propagation along the axon resembles **falling dominoes**: one 
 ---
 
 ### 10. Myelin & Saltatory Conduction / 髓鞘与跳跃式传导
+
+> 📑 **Slides 46, 48, 50-52**
+> ![Slide 46](images/lec05/slide-46.png)
+> ![Slide 48](images/lec05/slide-48.png)
+> ![Slide 50](images/lec05/slide-50.png)
+> ![Slide 52](images/lec05/slide-52.png)
 
 **中文解释**：
 髓鞘（myelin）是包裹在轴突外面的**绝缘层**，由特殊的胶质细胞产生：

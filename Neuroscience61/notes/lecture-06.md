@@ -11,6 +11,15 @@
 
 ### 1. Two Types of Synapses / 两种突触
 
+> 📑 **Slides 3-6, 9, 11-12**
+> ![Slide 3](images/lec06/slide-03.png)
+> ![Slide 4](images/lec06/slide-04.png)
+> ![Slide 5](images/lec06/slide-05.png)
+> ![Slide 6](images/lec06/slide-06.png)
+> ![Slide 9](images/lec06/slide-09.png)
+> ![Slide 11](images/lec06/slide-11.png)
+> ![Slide 12](images/lec06/slide-12.png)
+
 **中文解释**：
 突触是神经元之间通讯的连接点，分为两大类：
 
@@ -51,6 +60,11 @@ Synapse ultrastructure (under electron microscope): presynaptic terminal contain
 ---
 
 ### 2. Chemical Synaptic Transmission Sequence / 化学突触传递步骤
+
+> 📑 **Slides 8, 10, 14**
+> ![Slide 8](images/lec06/slide-08.png)
+> ![Slide 10](images/lec06/slide-10.png)
+> ![Slide 14](images/lec06/slide-14.png)
 
 **中文解释**：
 这是本节课的**核心内容**——化学突触传递的完整流程：
@@ -103,6 +117,11 @@ Key details:
 
 ### 3. Neurotransmitter Removal / 神经递质清除
 
+> 📑 **Slides 13, 54, 56**
+> ![Slide 13](images/lec06/slide-13.png)
+> ![Slide 54](images/lec06/slide-54.png)
+> ![Slide 56](images/lec06/slide-56.png)
+
 **中文解释**：
 突触传递完成后，必须及时清除突触间隙中的神经递质，否则信号会持续不断。清除机制有两种：
 
@@ -135,6 +154,14 @@ After synaptic transmission, neurotransmitter must be cleared from the synaptic 
 ---
 
 ### 4. Otto Loewi's Experiment / Loewi 经典实验
+
+> 📑 **Slides 15-19, 20**
+> ![Slide 15](images/lec06/slide-15.png)
+> ![Slide 16](images/lec06/slide-16.png)
+> ![Slide 17](images/lec06/slide-17.png)
+> ![Slide 18](images/lec06/slide-18.png)
+> ![Slide 19](images/lec06/slide-19.png)
+> ![Slide 20](images/lec06/slide-20.png)
 
 **中文解释**：
 1920 年复活节前夜，德国生理学家 Otto Loewi 在梦中想到一个实验设计，半夜醒来写了下来，但第二天发现自己写的字根本看不清。幸运的是，第二天晚上同样的灵感再次出现，这次他直接冲进实验室。
@@ -170,6 +197,11 @@ Otto Loewi and Henry Dale shared the Nobel Prize. Acetylcholine was the first ne
 ---
 
 ### 5. Key Neurotransmitters: Glutamate vs GABA / 谷氨酸 vs GABA
+
+> 📑 **Slides 23-24, 26**
+> ![Slide 23](images/lec06/slide-23.png)
+> ![Slide 24](images/lec06/slide-24.png)
+> ![Slide 26](images/lec06/slide-26.png)
 
 **中文解释**：
 
@@ -221,6 +253,13 @@ Other important neurotransmitters: dopamine, serotonin, norepinephrine, acetylch
 ---
 
 ### 6. Ionotropic vs Metabotropic Receptors / 离子型 vs 代谢型受体
+
+> 📑 **Slides 31, 42-44, 46**
+> ![Slide 31](images/lec06/slide-31.png)
+> ![Slide 42](images/lec06/slide-42.png)
+> ![Slide 43](images/lec06/slide-43.png)
+> ![Slide 44](images/lec06/slide-44.png)
+> ![Slide 46](images/lec06/slide-46.png)
 
 **中文解释**：
 
@@ -277,6 +316,13 @@ Postsynaptic receptors fall into two major categories, each with distinct proper
 ---
 
 ### 7. EPSP, IPSP & Synaptic Summation / 突触电位与整合
+
+> 📑 **Slides 33, 35, 37-39**
+> ![Slide 33](images/lec06/slide-33.png)
+> ![Slide 35](images/lec06/slide-35.png)
+> ![Slide 37](images/lec06/slide-37.png)
+> ![Slide 38](images/lec06/slide-38.png)
+> ![Slide 39](images/lec06/slide-39.png)
 
 **中文解释**：
 
@@ -346,6 +392,10 @@ output = activation_function(w1*x1 + w2*x2 + ... + wn*xn - bias)
 ---
 
 ### 8. Drug Mechanisms: Agonist vs Antagonist / 激动剂 vs 拮抗剂
+
+> 📑 **Slides 45, 47**
+> ![Slide 45](images/lec06/slide-45.png)
+> ![Slide 47](images/lec06/slide-47.png)
 
 **中文解释**：
 

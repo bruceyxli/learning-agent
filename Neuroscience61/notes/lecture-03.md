@@ -10,6 +10,12 @@ This lecture shifts from high-level brain-and-mind discussions to the foundation
 
 ### 1. The Periodic Table & Essential Elements for Life / 元素周期表与生命必需元素
 
+> 📑 **Slides 3-9**
+> ![Slide 5](images/lec03/slide-05.png)
+> ![Slide 6](images/lec03/slide-06.png)
+> ![Slide 8](images/lec03/slide-08.png)
+> ![Slide 9](images/lec03/slide-09.png)
+
 **中文解释**：
 生命主要由四种元素组成：氢（H）、碳（C）、氮（N）、氧（O）。记住它们的关键在于它们需要多少个电子来"填满"最外层轨道——氢需要1个、氧需要2个、氮需要3个、碳需要4个。这决定了它们各自能形成多少个化学键。周期表左边的元素（如钠Na、钾K）多一个电子很不稳定，右边的惰性气体（如氦He、氖Ne）电子已满不参与化学反应。
 
@@ -29,6 +35,11 @@ The professor noted: if you removed all the water from your body, you'd be mostl
 ---
 
 ### 2. Ionic Bonds vs. Covalent Bonds / 离子键与共价键
+
+> 📑 **Slides 10-14**
+> ![Slide 10](images/lec03/slide-10.png)
+> ![Slide 12](images/lec03/slide-12.png)
+> ![Slide 16](images/lec03/slide-16.png)
 
 **中文解释**：
 离子键（ionic bond）是通过一个原子把电子"让给"另一个原子形成的键，比如食盐NaCl——钠给出一个电子变成正离子，氯接收一个电子变成负离子，正负相吸结合在一起。离子键比较强但容易被水破坏（溶解）。共价键（covalent bond）是两个原子共享电子形成的键，比如水分子H2O中的O-H键，非常强，不容易断裂。身体里的化学反应主要是改变共价键，但这通常需要酶（enzyme）或能量来推动。
@@ -52,6 +63,11 @@ The professor emphasized: "Ionic bonds are strong but not that strong. They can 
 
 ### 3. Water and Polarity / 水的极性
 
+> 📑 **Slides 17-19**
+> ![Slide 17](images/lec03/slide-17.png)
+> ![Slide 18](images/lec03/slide-18.png)
+> ![Slide 19](images/lec03/slide-19.png)
+
 **中文解释**：
 水分子H2O整体是电中性的，但它是"极性"的——氧那一端略带负电，氢那端略带正电。这是因为氧原子比氢原子更"贪心"地抓住共享的电子。这种极性使得水能溶解带电的离子（如Na+、Cl-）：水分子用负端包围正离子，用正端包围负离子，形成"水合壳"。这就是为什么盐能溶于水。水的这个特性对生命至关重要——没有水，就没有化学反应发生的溶液环境。
 
@@ -71,6 +87,12 @@ The professor stressed: "We came from the ocean and that's what we primarily are
 ---
 
 ### 4. Hydrophilic vs. Hydrophobic / 亲水性与疏水性
+
+> 📑 **Slides 24-27**
+> ![Slide 24](images/lec03/slide-24.png)
+> ![Slide 25](images/lec03/slide-25.png)
+> ![Slide 26](images/lec03/slide-26.png)
+> ![Slide 27](images/lec03/slide-27.png)
 
 **中文解释**：
 亲水性（hydrophilic）的分子"喜欢"水，容易溶于水——比如离子（Na+、K+、Cl-）和极性分子（如糖）。疏水性（hydrophobic）的分子"怕"水，不溶于水——比如油脂。疏水分子通常是非极性的，只含碳和氢（碳氢化合物），像汽油、黄油。油和水不混合就是这个原理。还有一类叫"双亲性"（amphipathic）的分子，一部分亲水一部分疏水，比如乙醇和磷脂——这种分子对细胞膜极其重要。
@@ -95,6 +117,10 @@ The professor's rule of thumb: "Two different oils will mix. You can mix butter 
 
 ### 5. Hydrocarbons and Energy / 碳氢化合物与能量
 
+> 📑 **Slides 28-34**
+> ![Slide 28](images/lec03/slide-28.png)
+> ![Slide 34](images/lec03/slide-34.png)
+
 **中文解释**：
 纯碳氢化合物（只含C和H的分子）储存大量能量。燃烧它们（与氧气反应）会释放能量，产生CO2和H2O。这就是化石燃料的原理。我们的身体也类似——我们"燃烧"糖和脂肪来获取能量，只是不用明火，而是用酶控制的化学反应，但本质上都是碳氢键中储存的能量被释放出来。碳链越长，储存的能量越多。
 
@@ -116,6 +142,11 @@ The professor noted that ethanol has roughly as many calories as fat: "When you 
 ---
 
 ### 6. Reading Chemical Structures / 化学结构式的阅读规则
+
+> 📑 **Slides 35-41**
+> ![Slide 35](images/lec03/slide-35.png)
+> ![Slide 40](images/lec03/slide-40.png)
+> ![Slide 41](images/lec03/slide-41.png)
 
 **中文解释**：
 化学家画分子时有几条简化规则：(1) 不画碳（C）——线段的每个交叉点或端点默认是碳；(2) 不画氢（H）——如果碳的键数不够4个，缺的都补氢；(3) 必须画出氧（O）和氮（N），因为它们不是默认的。单线代表单键（共享2个电子），双线代表双键。记住：碳形成4个键，氧2个键，氮3个键，氢1个键。掌握这些规则后，看神经递质、药物分子的结构就不神秘了。
@@ -141,6 +172,10 @@ The professor emphasized: "The most important thing about a molecule is not the 
 ---
 
 ### 7. Neurotransmitters and Drugs: Structure Determines Function / 神经递质与药物：结构决定功能
+
+> 📑 **Slides 39, 42**
+> ![Slide 39](images/lec03/slide-39.png)
+> ![Slide 42](images/lec03/slide-42.png)
 
 **中文解释**：
 神经递质（如多巴胺、血清素）和药物（如安非他明、裸盖菇素）的化学结构非常相似，因为药物就是通过"模仿"神经递质来激活受体的。多巴胺来源于氨基酸酪氨酸，结构类似的安非他明和甲基安非他明会激活多巴胺受体；血清素来源于氨基酸色氨酸，结构类似的裸盖菇素（psilocin）会激活血清素受体导致幻觉。看懂分子结构，就能直观理解为什么某种药物作用于某种受体。
@@ -171,6 +206,11 @@ The professor's key message: "Looking at the core structure, you get an intuitio
 
 ### 8. Amino Acids / 氨基酸
 
+> 📑 **Slides 29, 58-59**
+> ![Slide 29](images/lec03/slide-29.png)
+> ![Slide 58](images/lec03/slide-58.png)
+> ![Slide 59](images/lec03/slide-59.png)
+
 **中文解释**：
 氨基酸（amino acid）是蛋白质的基本构建单元。每个氨基酸都有一个中心碳，连着四样东西：一个氨基（-NH2，即"amino"部分）、一个羧基（-COOH，即"acid"部分）、一个氢、和一个"R基团"。R基团有20种不同形式，决定了这是哪种氨基酸。氨基酸的名字就是这样来的：amino（氨基）+ acid（酸）。"酸"是因为-COOH可以释放氢离子。
 
@@ -185,7 +225,6 @@ Amino acids（氨基酸）are the fundamental building blocks of proteins. Every
 There are **20 different amino acids** in biological proteins, each with a different R group. For example: tryptophan has the double-ring structure, phenylalanine has a benzene ring, glutamate has an acidic side chain. Each amino acid is represented by a single letter code (e.g., K = lysine), though even the professor admitted he doesn't remember all of them.
 
 The professor explained the naming: "amino" comes from the amine group (-NH2), and "acid" because the -COOH group can release a hydrogen ion (H+) into water, which is the definition of an acid（酸）.
-
 **例子 Example**：
 - Tyrosine (amino acid) --> remove -COOH, add -OH --> dopamine (neurotransmitter)
 - Tryptophan (amino acid) --> remove -COOH, add -OH --> serotonin (neurotransmitter)
@@ -196,6 +235,11 @@ The professor explained the naming: "amino" comes from the amine group (-NH2), a
 ---
 
 ### 9. The Four Biological Macromolecules / 四大生物大分子
+
+> 📑 **Slides 43-45**
+> ![Slide 43](images/lec03/slide-43.png)
+> ![Slide 44](images/lec03/slide-44.png)
+> ![Slide 45](images/lec03/slide-45.png)
 
 **中文解释**：
 细胞里有四种主要的大分子：(1) 碳水化合物（糖类）——身体的主要能量来源；(2) 脂肪/脂质——长期能量储存，也构成细胞膜；(3) 蛋白质——执行几乎所有细胞功能；(4) 核酸（DNA/RNA）——遗传信息的载体。它们被称为"大分子"是因为它们可以变得非常巨大——DNA可以长达几百英尺，蛋白质由数百个氨基酸组成。
@@ -223,6 +267,12 @@ They are called "macro" molecules because they can be enormous: DNA is hundreds 
 
 ### 10. Phospholipids and Cell Membranes / 磷脂与细胞膜
 
+> 📑 **Slides 46-52**
+> ![Slide 46](images/lec03/slide-46.png)
+> ![Slide 48](images/lec03/slide-48.png)
+> ![Slide 50](images/lec03/slide-50.png)
+> ![Slide 52](images/lec03/slide-52.png)
+
 **中文解释**：
 磷脂（phospholipid）是一种特殊的脂肪分子，有两条疏水的碳氢链（"尾巴"）和一个亲水的"头部"（含磷基团）。因为它一端亲水一端疏水，在水溶液中磷脂会自发排列成双层结构——两层磷脂尾对尾排列，亲水头朝外接触水，疏水尾朝内远离水。这就形成了"磷脂双分子层"——所有细胞膜的基本结构。细胞本质上就是一个磷脂油滴，把内部和外部隔开，让内部的化学反应更容易发生。
 
@@ -248,6 +298,11 @@ The professor described the cell at its most fundamental level: "A cell is a tin
 
 ### 11. Ion Channels and Membrane Proteins / 离子通道与膜蛋白
 
+> 📑 **Slides 54-57**
+> ![Slide 55](images/lec03/slide-55.png)
+> ![Slide 56](images/lec03/slide-56.png)
+> ![Slide 57](images/lec03/slide-57.png)
+
 **中文解释**：
 因为细胞膜的疏水内部阻挡了离子和极性分子通过，细胞需要蛋白质来充当"通道"让特定物质进出。最重要的一种是离子通道（ion channel）——一种特殊蛋白质，其内部是亲水的"孔道"，允许离子（如Na+、K+、Cl-）通过。离子穿过膜就产生了电荷流动，电荷流动就是电——这正是神经元信号传导（动作电位）的基础。离子永远不会自己穿过脂质膜，只能通过通道蛋白。
 
@@ -270,6 +325,12 @@ The professor also noted that some very "greasy" molecules (like certain psyched
 ---
 
 ### 12. Protein Structure: From Sequence to Function / 蛋白质结构：从序列到功能
+
+> 📑 **Slides 62-71**
+> ![Slide 62](images/lec03/slide-62.png)
+> ![Slide 64](images/lec03/slide-64.png)
+> ![Slide 69](images/lec03/slide-69.png)
+> ![Slide 71](images/lec03/slide-71.png)
 
 **中文解释**：
 蛋白质是由氨基酸通过"肽键"连接而成的长链。两个氨基酸结合时，一个的-COOH和另一个的-NH2反应，失去一个水分子（H2O），形成肽键。这就像乐高积木一样可以不断延伸。蛋白质有四级结构：一级结构是氨基酸序列；二级结构是螺旋（helix）和折叠片（sheet）；三级结构是整体三维折叠；四级结构是多个蛋白质链组装在一起。蛋白质的三维结构决定了它的功能——是当酶、受体还是离子通道。
@@ -296,6 +357,10 @@ Protein structure has four levels:
 
 ### 13. Receptors / 受体
 
+> 📑 **Slides 62, 72**
+> ![Slide 63](images/lec03/slide-63.png)
+> ![Slide 72](images/lec03/slide-72.png)
+
 **中文解释**：
 受体（receptor）是细胞表面的蛋白质，能与特定的神经递质结合。当神经递质（如多巴胺）与其受体结合时，会引发细胞内的信号传导——可能是启动某个信号级联反应，也可能是产生电信号（动作电位）。这种结合不是化学反应，而是一种弱的、可逆的结合。药物之所以起作用，就是因为它们的形状和神经递质相似，能"骗过"受体。
 
@@ -316,6 +381,11 @@ The professor explained what happens with psilocybin: "If you load up your brain
 ---
 
 ### 14. AlphaFold: AI and Protein Structure Prediction / AlphaFold：AI预测蛋白质结构
+
+> 📑 **Slides 86-89**
+> ![Slide 87](images/lec03/slide-87.png)
+> ![Slide 88](images/lec03/slide-88.png)
+> ![Slide 89](images/lec03/slide-89.png)
 
 **中文解释**：
 AlphaFold是一个AI模型，只需要输入氨基酸序列（一级结构），就能预测蛋白质的三维结构。虽然不总是完全准确，但已经相当好了。这对药物研发意义重大——制药公司可以用预测的蛋白质结构做计算机模拟，尝试设计能精确"嵌入"受体的新药分子。教授称这是结构生物学和药物发现的"巨大分水岭"。

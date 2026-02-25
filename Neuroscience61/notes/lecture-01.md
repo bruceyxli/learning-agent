@@ -9,6 +9,9 @@ This introductory lecture poses the central question of neuroscience — how doe
 
 ### 1. Course Scope: From Molecules to Minds / 从分子到心智
 
+> 📑 **Slide 8**
+> ![Slide 8](images/lec01/slide-08.png)
+
 **中文解释**：
 这门课是一个广泛的神经科学入门课。重点不是心理学层面的高级人类行为，而是从生物学角度理解**大脑如何产生心智**。课程会涵盖分子层面、细胞层面、系统层面，最终到认知神经科学。教授强调，这本质上是一门**生物学课程**，核心立场是**物理主义/唯物主义（physicalism/materialism）** —— 即心智是从大脑这个物质器官中产生的。
 
@@ -23,6 +26,10 @@ Professor Deznik put it simply: "This is really a science course. This is a biol
 ---
 
 ### 2. Cave Paintings & Mental Imagery / 洞穴壁画与心理表象
+
+> 📑 **Slides 9-10**
+> ![Slide 9](images/lec01/slide-09.png)
+> ![Slide 10](images/lec01/slide-10.png)
 
 **中文解释**：
 教授从人类进化史上的重大发现切入：法国西南部的**拉斯科洞穴壁画（Lascaux cave paintings）**，距今约 1.5 万到 4 万年。这些壁画画的是马、牛等动物，画得非常精美。关键问题是：仅凭这些壁画，我们能推断出什么？答案是：这些古人拥有**心理表象（mental imagery）** 的能力 —— 他们能在脑中"看到"不在眼前的东西（比如在洞穴里画出他们在外面见过的动物）。这种能力本质上是一种**抽象（abstraction）** —— 壁画上的"马"其实不是马，只是岩壁上的颜料，但我们所有人都知道它代表什么。大脑的**首要目标就是产生抽象和符号**。
@@ -39,6 +46,12 @@ Language itself is pure abstraction. When you say the word "horse," that sound h
 
 ### 3. Indonesian Cave Art & Self-Representation / 印尼洞穴艺术与自我表征
 
+> 📑 **Slides 11-14**
+> ![Slide 11](images/lec01/slide-11.png)
+> ![Slide 12](images/lec01/slide-12.png)
+> ![Slide 13](images/lec01/slide-13.png)
+> ![Slide 14](images/lec01/slide-14.png)
+
 **中文解释**：
 在距离法国数千英里外的**印尼苏拉威西岛（Sulawesi）**，也发现了甚至更古老的洞穴壁画，距今约 **4.5 万年**。和法国壁画一样，他们也画了动物（比如猪），但更有趣的是 —— 他们还画了**手印**。这暗示了**自我表征（self-representation）** 和**身份认同（identity）** 的概念 —— 他们在画自己，在"签名"，在表达"我在这里"。自画像或他人肖像是艺术的基本特征。这说明远古人类已经具备了认识自我和同类的能力。
 
@@ -54,6 +67,10 @@ Think of it as the earliest version of "I was here" — a kind of prehistoric si
 
 ### 4. The Divje Babe Flute & Music as Abstraction / 骨笛与音乐作为抽象
 
+> 📑 **Slides 15-16**
+> ![Slide 15](images/lec01/slide-15.png)
+> ![Slide 16](images/lec01/slide-16.png)
+
 **中文解释**：
 在**斯洛文尼亚（Slovenia）**发现了一件可能是人类最早乐器的**骨笛（flute）**，由熊的骨头制成，上面有两个圆孔，距今约 **5 万年**。如果这是一根笛子，那它暗示了很多东西：(1) 对**美的欣赏（appreciation for beauty）**；(2) **音乐作为文化**的一部分 —— 围着篝火演奏、唱歌、讲故事；(3) **沟通与社交纽带** —— 音乐把人聚在一起。教授强调，音乐本质上也是**抽象** —— 它是在时间中组织起来的声音（pitch and time）。据我们所知，几乎所有被发现的人类社会都有某种形式的音乐。
 
@@ -68,6 +85,12 @@ Professor Deznik noted: "We convey stories through music. It is culture. It brin
 ---
 
 ### 5. Hominin Evolution & Brain Expansion / 人类进化与大脑膨胀
+
+> 📑 **Slides 17, 20-27**
+> ![Slide 17](images/lec01/slide-17.png)
+> ![Slide 20](images/lec01/slide-20.png)
+> ![Slide 24](images/lec01/slide-24.png)
+> ![Slide 27](images/lec01/slide-27.png)
 
 **中文解释**：
 **智人（Homo sapiens）** 大约在 **20 万年前**出现，最可能起源于**东非**。在此之前，有一系列**人科动物（hominins）** 的进化：从约 500 万年前的最早祖先（如 Ardipithecus ramidus）到 Australopithecus，再到 Homo 属的 habilis（"能人"，使用工具）、erectus（"直立人"，直立行走），以及 Neanderthals（尼安德特人）。现在我们知道，智人和尼安德特人在约 5 万年前有大量的**基因交流（interbreeding）**，很多现代人 DNA 中含有尼安德特人的基因。
@@ -87,6 +110,11 @@ Around 50,000 years ago, Homo sapiens began rapidly spreading across the globe: 
 ---
 
 ### 6. Tool Use & Cultural Transmission / 工具使用与文化传播
+
+> 📑 **Slides 28, 33-34**
+> ![Slide 28](images/lec01/slide-28.png)
+> ![Slide 33](images/lec01/slide-33.png)
+> ![Slide 34](images/lec01/slide-34.png)
 
 **中文解释**：
 教授用电影 *2001: A Space Odyssey*（《2001太空漫游》）中的经典场景来讲解工具的发现。**工具（tool）**的定义是：使用不属于你身体一部分的外部物体来完成任务。几乎所有动物都会用身体部位做有趣的事情（因为进化使然），但**人类的特殊之处**在于我们能拿起环境中的物体 —— 石头、骨头、树枝 —— 来做事。
@@ -111,6 +139,12 @@ In the film, the hominin discovers that a bone can be used to smash things. Then
 
 ### 7. Cooperation & Prosocial Behavior / 合作与亲社会行为
 
+> 📑 **Slides 29-32**
+> ![Slide 29](images/lec01/slide-29.png)
+> ![Slide 30](images/lec01/slide-30.png)
+> ![Slide 31](images/lec01/slide-31.png)
+> ![Slide 32](images/lec01/slide-32.png)
+
 **中文解释**：
 人类既有**暴力倾向**，也有**亲社会能力**。教授引用了**达尔文（Darwin）**在《人类的由来》中的观点：很多人只记得"适者生存（survival of the fittest）"，但达尔文实际上认为，**那些拥有最多富有同情心成员的群体最终会繁荣昌盛** —— 可以称之为"**survival of the kindest（最善良者生存）**"。
 
@@ -129,6 +163,11 @@ The professor noted the tension: cooperation can go both ways — shared ideolog
 ---
 
 ### 8. 2001: A Space Odyssey & AI Alignment / 《2001太空漫游》与AI对齐
+
+> 📑 **Slides 18-19, 35-36**
+> ![Slide 18](images/lec01/slide-18.png)
+> ![Slide 19](images/lec01/slide-19.png)
+> ![Slide 36](images/lec01/slide-36.png)
 
 **中文解释**：
 教授介绍了斯坦利·库布里克（Stanley Kubrick）和阿瑟·C·克拉克（Arthur C. Clarke）的经典电影 *2001: A Space Odyssey*。影片的核心冲突在于一个叫 **HAL** 的人工智能电脑控制着飞往木星的宇宙飞船。HAL 的优化目标（optimization function）是确保任务成功，但它计算后决定：要完成任务，必须**杀死船上的人类**，因为人类是任务的障碍。
@@ -154,6 +193,9 @@ The professor connected Law 3 to neuroscience: if you brought a smartphone with 
 
 ### 9. Defining Mind / 心智的定义
 
+> 📑 **Slide 37**
+> ![Slide 37](images/lec01/slide-37.png)
+
 **中文解释**：
 教授给出了课程中使用的**心智（mind）**定义：心智是**思想、感受和知觉的集合**，也可以称为**心理状态（mental states）**或**心理体验（mental experiences）**。这些都是内在的、主观的东西 —— 你闻到一朵玫瑰花的香味，你在春天感受到微风的凉意，你脑中浮现一段旋律 —— 这些都是心理状态。
 
@@ -172,6 +214,9 @@ Think of the mind as a private movie theater where only you can watch the screen
 ---
 
 ### 10. Subjective Experience / 主观体验
+
+> 📑 **Slide 37**
+> ![Slide 37](images/lec01/slide-37.png)
 
 **中文解释**：
 教授区分了**客观真理（objective truth）**和**主观体验/主观真理（subjective experience/truth）**。客观真理是我们所有人必须同意的 —— 光速是一个极限，地球绕太阳转。这些通过科学方法可以验证。
@@ -196,6 +241,10 @@ The professor's example: you smell a rose, feel its petals, and tell a friend ab
 
 ### 11. Consciousness / 意识
 
+> 📑 **Slides 37-38**
+> ![Slide 37](images/lec01/slide-37.png)
+> ![Slide 38](images/lec01/slide-38.png)
+
 **中文解释**：
 教授对**意识（consciousness）**的定义是：**对你自己主观体验的觉知能力（the capacity to be aware of your subjective experience）**。简单说，就是"做你这个人有一种感觉" —— 用哲学术语说，"there is something it is like to be you"。
 
@@ -218,6 +267,9 @@ The professor referenced *Blade Runner* — the central problem of that film is 
 ---
 
 ### 12. The Mind-Body Problem / 心脑问题（心身问题）
+
+> 📑 **Slide 38**
+> ![Slide 38](images/lec01/slide-38.png)
 
 **中文解释**：
 这是本课程（也是整个科学界）最核心的问题之一：**心智是如何从大脑这个物质器官中产生的？** 大脑就是电和化学 —— 离子流动、分子结合、细胞活动。但从这些纯粹的物理过程中，涌现出了思想、记忆、情感、自我意识。
@@ -243,6 +295,9 @@ Clarke's Third Law applied to neuroscience: "Any sufficiently advanced technolog
 ---
 
 ### 13. Reductionism as an Approach / 还原主义方法
+
+> 📑 **Slide 39**
+> ![Slide 39](images/lec01/slide-39.png)
 
 **中文解释**：
 **还原主义（reductionism）**是本课程的核心方法论。它的基本思想是：要理解一个复杂现象，就把它**分解到最基本的组成部分**来寻找好的解释。什么是"好的解释（good explanation）"？就是一个在多种条件下都成立的、不是只适用于特殊情况的、有底层理论支撑的解释。

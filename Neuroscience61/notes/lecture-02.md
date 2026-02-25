@@ -10,6 +10,11 @@ This lecture continues the philosophical discussion of the mind-body problem (fr
 
 ### 1. Descartes and Mind-Body Dualism（笛卡尔与身心二元论）
 
+> 📑 **Slides 3-5, 8**
+> ![Slide 3](images/lec02/slide-03.png)
+> ![Slide 5](images/lec02/slide-05.png)
+> ![Slide 8](images/lec02/slide-08.png)
+
 **中文解释**：
 笛卡尔（Rene Descartes）是历史上最著名的二元论者（dualist）。他认为"心灵"（mind）和"大脑/身体"（brain/body）是两个完全不同的东西——一个是物理的、客观的，另一个是内在的、主观的。他提出了 *res extensa*（有形实体，物质世界）和 *res cogitans*（思维实体，精神世界）的区分。虽然他致力于理解大脑的物理机制（比如感知、视觉），但他认为心灵是科学无法触及的。
 
@@ -24,6 +29,10 @@ Descartes drew diagrams of how a person might feel heat from a fire. He hypothes
 ---
 
 ### 2. Modern Perspectives on the Mind-Body Problem（现代身心问题观点）
+
+> 📑 **Slides 10-11**
+> ![Slide 10](images/lec02/slide-10.png)
+> ![Slide 11](images/lec02/slide-11.png)
 
 **中文解释**：
 今天的神经科学家大多不接受二元论。主流观点是：心灵（mind）从大脑（brain）中涌现（emerge），两者不是分开的。但我们至今还没有找到具体是哪些神经元产生了意识。哲学家 David Chalmers 认为意识问题可能根本无法用科学方法解决（"困难问题"）；而 Dan Dennett 则走另一个极端，认为心灵其实是一种幻觉——大脑制造了这种主观体验，但并没有什么超越物质的东西。
@@ -40,6 +49,11 @@ The reflex arc（反射弧）: when your hand touches a hot pan, you withdraw it
 
 ### 3. Evolution and the Tree of Life（进化与生命之树）
 
+> 📑 **Slides 14, 18-19**
+> ![Slide 14](images/lec02/slide-14.png)
+> ![Slide 18](images/lec02/slide-18.png)
+> ![Slide 19](images/lec02/slide-19.png)
+
 **中文解释**：
 达尔文（Charles Darwin）和华莱士（Alfred Wallace）独立提出了自然选择进化论（theory of evolution by natural selection）。核心思想是：从极简单的生命起步，通过遗传变异（genetic variation）和自然选择（natural selection），经过数十亿年的时间，产生了无比丰富的生物多样性。地球大约有46亿年历史，生命在约38亿年前出现，但很长时间内都只是单细胞生物。大约15亿年前真核生物（eukaryotes）开始多样化，然后出现了从单细胞到多细胞的关键转变，最终在6亿年内演化出了包括人类在内的复杂动物。
 
@@ -54,6 +68,13 @@ The professor noted that self-replication（自我复制）is the key principle 
 ---
 
 ### 4. Nervous Systems Across Species（不同物种的神经系统）
+
+> 📑 **Slides 28-30, 32, 34, 37**
+> ![Slide 28](images/lec02/slide-28.png)
+> ![Slide 29](images/lec02/slide-29.png)
+> ![Slide 32](images/lec02/slide-32.png)
+> ![Slide 34](images/lec02/slide-34.png)
+> ![Slide 37](images/lec02/slide-37.png)
 
 **中文解释**：
 不同动物的神经系统复杂程度差异巨大。海绵（sponges）没有神经系统；水母（jellyfish）有原始的神经网络（nerve net）；秀丽隐杆线虫（C. elegans）只有302个神经元，但整个连接图谱已经被绘制出来，我们仍然没有完全理解它；果蝇（Drosophila）有约15万个神经元，最近其大脑已被完全映射；章鱼（octopus）有约6亿个神经元（比狗还多！），是最复杂的无脊椎动物；人类有约890亿个神经元。
@@ -76,6 +97,10 @@ The professor emphasized the octopus as a fascinating organism: it can change it
 
 ### 5. Why Nervous Systems Evolved: The Need for Speed（神经系统为何进化：速度的需求）
 
+> 📑 **Slides 41-42**
+> ![Slide 41](images/lec02/slide-41.png)
+> ![Slide 42](images/lec02/slide-42.png)
+
 **中文解释**：
 为什么需要神经系统？关键在于速度。单细胞生物（如阿米巴）可以通过化学信号在细胞内传递信息，因为它们很小。但对于大型多细胞动物（如大象），如果用化学扩散来传递信号，可能要等几千年才能移动。电信号（electrical signaling）是最快的信号传递方式，这就是神经系统存在的根本原因。从进化的角度看，快速反应对生存至关重要——你需要迅速逃离捕食者。
 
@@ -91,6 +116,9 @@ The professor suggested a simple experiment: put food coloring in a cup of water
 
 ### 6. Galvani and the Discovery of Animal Electricity（伽伐尼与动物电的发现）
 
+> 📑 **Slide 43**
+> ![Slide 43](images/lec02/slide-43.png)
+
 **中文解释**：
 在18世纪，人们还不知道神经系统靠什么传递信号。笛卡尔认为是流体力学。真正的突破来自意大利科学家伽伐尼（Luigi Galvani），他在解剖青蛙时发现：用静电刺激神经，肌肉就会跳动。这证明了电是神经系统传递信号的媒介——他称之为"动物电"（animal electricity）。这是神经科学史上最基础的发现之一。
 
@@ -105,6 +133,12 @@ The professor drew a connection to Frankenstein -- imagine shocking a dead frog 
 ---
 
 ### 7. The Neuron Doctrine: Golgi vs. Cajal（神经元学说：高尔基 vs. 卡哈尔）
+
+> 📑 **Slides 44-48**
+> ![Slide 44](images/lec02/slide-44.png)
+> ![Slide 45](images/lec02/slide-45.png)
+> ![Slide 46](images/lec02/slide-46.png)
+> ![Slide 48](images/lec02/slide-48.png)
 
 **中文解释**：
 19世纪末，两位神经解剖学家——意大利的高尔基（Camillo Golgi）和西班牙的卡哈尔（Santiago Ramon y Cajal）——对神经系统的基本结构提出了截然相反的理论。高尔基发明了一种染色方法（Golgi stain），可以随机染出约1%的神经元，使它们在显微镜下清晰可见。高尔基认为神经系统是一个"网状体"（reticulum），所有细胞物理融合成一个巨大网络，电信号直接流通。卡哈尔则认为神经元是独立的细胞，通过化学物质（而非直接电连接）相互通信。事实证明两者都部分正确，但主导机制是卡哈尔的理论：电信号→化学信号（神经递质释放）→电信号，循环往复。
@@ -125,6 +159,9 @@ The professor noted that despite the chemical step seeming slow, synaptic transm
 
 ### 8. Neuron Structure: Dendrites, Cell Body, and Axon（神经元结构：树突、细胞体、轴突）
 
+> 📑 **Slide 49**
+> ![Slide 49](images/lec02/slide-49.png)
+
 **中文解释**：
 神经元和其他细胞一样有细胞核（nucleus）和细胞体（cell body/soma），包含DNA和各种细胞器。但神经元的独特之处在于它们高度分化且不对称：一侧是树突（dendrites），像天线一样接收来自其他神经元的信号（输入端）；另一侧是轴突（axon），像输出电缆一样发送信号给其他神经元（输出端）。绝大多数神经元都遵循这个模式：树突接收输入，轴突发送输出。
 
@@ -144,6 +181,9 @@ Purkinje neurons（浦肯野细胞）in the cerebellum are one of the most famou
 
 ### 9. Synapses and Plasticity（突触与可塑性）
 
+> 📑 **Slide 51**
+> ![Slide 51](images/lec02/slide-51.png)
+
 **中文解释**：
 突触（synapse）是一个神经元的轴突与另一个神经元的树突之间的连接点，信号在这里从一个细胞传递到下一个细胞。突触不仅是信号传递的场所，更是可塑性（plasticity）的场所——突触可以变强、变弱、变大，以响应经验和学习。你记住一个人的名字、学到一个知识点，本质上都是突触结构的改变。短期记忆有不同的机制，但任何持续数分钟到数年的记忆都涉及突触结构的物理变化。
 
@@ -158,6 +198,10 @@ The professor discussed the hippocampus（海马体）, a structure absolutely c
 ---
 
 ### 10. Vertebrate Brain Development and Comparative Neuroanatomy（脊椎动物脑发育与比较神经解剖学）
+
+> 📑 **Slides 39-40**
+> ![Slide 39](images/lec02/slide-39.png)
+> ![Slide 40](images/lec02/slide-40.png)
 
 **中文解释**：
 几乎所有脊椎动物（鸟、鼠、人）在受精后不久，神经系统都以一根"管子"（neural tube）的形式出现，由神经干细胞组成。这根管子分为四个区域，分别发育成前脑（forebrain）、中脑（midbrain）、后脑（hindbrain）和脊髓（spinal cord）。虽然不同物种的成年大脑看起来很不一样，但我们可以找到同源结构（homologous structures）。从鱼到人，变化最大的是大脑皮层（cerebrum/cerebral cortex）——在人类中占据了大部分脑容量。人脑之所以有褶皱（folding），是因为皮层面积太大（展开后像个披萨盒大小），需要折叠才能塞进头骨里。
@@ -180,6 +224,10 @@ The superior colliculus（上丘）is a structure conserved from fish (where it 
 
 ### 11. Functional Specialization and Clinical Consequences（脑区功能特化与临床后果）
 
+> 📑 **Slides 60, 70**
+> ![Slide 60](images/lec02/slide-60.png)
+> ![Slide 70](images/lec02/slide-70.png)
+
 **中文解释**：
 大脑不同区域有不同功能，损伤不同区域会导致不同后果。大脑皮层（cerebrum）损伤通常不会致命——中风患者可能会瘫痪一侧身体但能存活（如著名的Phineas Gage案例，铁棒穿过前额叶皮层，人活了下来但性格大变）。但脑干（brainstem）/延髓（medulla）损伤往往是致命的，因为它控制呼吸等基本生命功能。还有一种极端情况叫"闭锁综合征"（locked-in syndrome）——脑桥损伤导致大脑完全正常但无法控制身体，曾有患者仅靠眨一只眼写了一本书。
 
@@ -198,6 +246,12 @@ Conversely to locked-in syndrome, patients with massive cortical strokes may be 
 ---
 
 ### 12. Gross Anatomy of the Human Brain（人脑的大体解剖）
+
+> 📑 **Slides 54, 58, 64, 68-69**
+> ![Slide 54](images/lec02/slide-54.png)
+> ![Slide 58](images/lec02/slide-58.png)
+> ![Slide 64](images/lec02/slide-64.png)
+> ![Slide 68](images/lec02/slide-68.png)
 
 **中文解释**：
 人脑有四个主要脑叶（lobes）：额叶（frontal lobe，执行功能、决策）、顶叶（parietal lobe，体感和空间认知）、枕叶（occipital lobe，几乎完全负责视觉）、颞叶（temporal lobe，物体识别、记忆、听觉）。两个半球之间通过胼胝体（corpus callosum）连接，约2亿条轴突构成的巨大信息高速公路。如果切断胼胝体（用于治疗癫痫），会出现"裂脑综合征"（split-brain syndrome），患者可能一只手扣纽扣另一只手解纽扣。灰质（gray matter）在外层，包含细胞体和树突；白质（white matter）在内部，主要是轴突。
@@ -224,6 +278,10 @@ The professor compared brain size across species: cats, rats, rhesus macaques, a
 
 ### 13. Brain Vasculature and Stroke（脑血管与中风）
 
+> 📑 **Slides 73-74**
+> ![Slide 73](images/lec02/slide-73.png)
+> ![Slide 74](images/lec02/slide-74.png)
+
 **中文解释**：
 人脑的血管系统非常精密。每侧大脑有三条主要大血管：前大脑动脉（anterior cerebral artery）、中大脑动脉（middle cerebral artery）、后大脑动脉（posterior cerebral artery）。如果这些血管发生阻塞（occlusion），就会导致中风（stroke）。阻塞位置决定了中风的严重程度——大血管阻塞导致大面积中风，小血管阻塞可能完全感觉不到。
 
@@ -238,6 +296,9 @@ The professor explained that if you have a blockage in one of the really big ves
 ---
 
 ### 14. Synaptic Development, Pruning, and Critical Periods（突触发育、修剪与关键期）
+
+> 📑 **Slide 69**
+> ![Slide 69](images/lec02/slide-69.png)
 
 **中文解释**：
 大脑发育过程中，早期实际上会形成过多的突触连接（hyper-innervation），然后经历"修剪"（pruning）过程——不太有用的突触被去除，有用的被保留。这主要由基因决定，但经验也起作用。不同脑区的发育时间表不同，比如前额叶皮层是最晚成熟的，大学年龄的学生的前额叶仍在发育中。还存在"关键期"（critical periods），在这些时期大脑对特定经验特别敏感——例如语言学习在年幼时效率最高，如果早期一只眼睛功能受损（如白内障）不及时治疗，可能导致永久性弱视（amblyopia）。

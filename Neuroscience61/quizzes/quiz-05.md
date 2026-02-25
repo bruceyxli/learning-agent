@@ -1,12 +1,8 @@
-# Quiz: Lecture 5 — Neuronal Biophysics: Membrane & Action Potentials
-
-> 日期: 2026-02-05 | 对应: Lecture 5
-
----
+# Quiz: Lecture 5 — Neuronal Biophysics: Membrane Potential & Action Potential
 
 ## 概念题 Concept Questions
 
-### Q1. 神经元静息膜电位（resting membrane potential）大约是多少？
+**1.** What is the approximate resting membrane potential of a typical neuron?
 - A) 0 mV
 - B) +30 mV
 - C) -65 mV
@@ -16,173 +12,144 @@
 <summary>答案与解析</summary>
 
 **答案：C**
-
-静息膜电位约为 -60 ~ -70 mV（课上用 -65 mV 举例）。负值是因为细胞内有多余的负电荷。0 mV 表示无电荷分离；+30 mV 是动作电位的峰值；-120 mV 太负了，不是正常静息值。
+The resting membrane potential (静息膜电位) is approximately -60 to -70 mV (the lecture uses -65 mV as a representative value). The negative sign indicates that the inside of the cell is more negative relative to the outside. 0 mV would mean no charge separation; +30 mV is the peak of an action potential (动作电位); -120 mV is far too negative for a normal resting state.
 </details>
 
 ---
 
-### Q2. 钠钾泵（Na⁺/K⁺ ATPase）每个循环做什么？
-- A) 泵入 3 个 Na⁺，泵出 2 个 K⁺
-- B) 泵出 3 个 Na⁺，泵入 2 个 K⁺
-- C) 泵出 2 个 Na⁺，泵入 3 个 K⁺
-- D) 同时泵出 Na⁺ 和 K⁺
+**2.** Which ion is the ONLY one with higher concentration inside the cell than outside?
+- A) Na+
+- B) Ca2+
+- C) Cl-
+- D) K+
+
+<details>
+<summary>答案与解析</summary>
+
+**答案：D**
+K+ (potassium / 钾) is the only major ion concentrated inside the cell (~140 mM inside vs ~5 mM outside). The other three major ions — Na+ (钠), Ca2+ (钙), and Cl- (氯) — are all concentrated outside the cell. The professor's mnemonic: the extracellular fluid resembles seawater (high Na+, Cl-, Ca2+), while K+ "stays at home" inside the cell.
+</details>
+
+---
+
+**3.** The Na+/K+ ATPase pump (钠钾泵) transports ions in what ratio per cycle?
+- A) 2 Na+ out, 3 K+ in
+- B) 3 Na+ out, 2 K+ in
+- C) 3 Na+ in, 2 K+ out
+- D) Equal numbers of Na+ and K+ in opposite directions
 
 <details>
 <summary>答案与解析</summary>
 
 **答案：B**
-
-Na⁺/K⁺ ATPase 每个循环泵出 3 个 Na⁺ 到细胞外，泵入 2 个 K⁺ 到细胞内，消耗 1 个 ATP。这维持了 Na⁺ 外高内低、K⁺ 内高外低的浓度梯度。
+Each cycle of the Na+/K+ ATPase consumes 1 ATP and pumps 3 Na+ out of the cell and 2 K+ into the cell, working against their respective concentration gradients (浓度梯度). This active transport (主动运输) maintains the ionic asymmetry that is the foundation of all electrical signaling. The pump consumes roughly 10% of your total daily energy.
 </details>
 
 ---
 
-### Q3. 神经元静息时，膜主要对哪种离子有通透性？
-- A) Na⁺
-- B) Ca²⁺
-- C) K⁺
-- D) Cl⁻
-
-<details>
-<summary>答案与解析</summary>
-
-**答案：C**
-
-静息时膜上有 leak K⁺ channels（漏钾通道）始终开放，使膜主要对 K⁺ 通透。K⁺ 顺浓度梯度外流，留下多余负电荷，这就是静息电位为负值的直接原因。
-</details>
-
----
-
-### Q4. Channels 和 pumps 的关键区别是什么？
-- A) Channels 是蛋白质，pumps 不是
-- B) Channels 需要 ATP，pumps 不需要
-- C) Channels 是被动的（不需要能量），pumps 是主动的（需要 ATP）
-- D) Channels 只存在于神经元，pumps 存在于所有细胞
-
-<details>
-<summary>答案与解析</summary>
-
-**答案：C**
-
-Channels 是被动的：离子顺浓度梯度流动，不需要 ATP，只要通道打开。Pumps 是主动的：消耗 ATP 将离子逆浓度梯度搬运。两者都是膜蛋白。
-</details>
-
----
-
-### Q5. 去极化（depolarization）是指什么？
-- A) 膜电位从 -65 mV 变为 -80 mV
-- B) 膜电位从 -65 mV 变为 -55 mV
-- C) 膜电位保持在 -65 mV 不变
-- D) 膜电位从 +30 mV 变为 0 mV
+**4.** What primarily generates the resting membrane potential in a neuron?
+- A) The Na+/K+ pump directly creating a voltage through unequal ion transport
+- B) K+ diffusing outward through leak channels, leaving behind impermeant negative ions
+- C) Na+ rushing into the cell through voltage-gated channels
+- D) Cl- accumulating inside the cell
 
 <details>
 <summary>答案与解析</summary>
 
 **答案：B**
-
-Depolarization = 膜电位变得更接近零（更不负）。从 -65 → -55 是去极化。A 选项（更负）是 hyperpolarization（超极化）。D 是 repolarization（复极化）的一部分。
+The resting potential arises because the membrane has leak K+ channels (漏钾通道) that are always open. K+ flows down its concentration gradient (化学驱动力 / chemical driving force) from inside (high) to outside (low). As K+ leaves, it abandons impermeant negative ions (like protein anions) inside the cell, making the interior progressively more negative. This builds an electrical driving force (电驱动力) that opposes further K+ efflux. At electrochemical equilibrium (电化学平衡), the two forces balance, producing a voltage of about -60 to -70 mV. Julius Bernstein first described this principle.
 </details>
 
 ---
 
-## 应用题 Application Questions
-
-### Q6. 如果用 ouabain（乌本苷）阻断神经元的钠钾泵，经过足够长的时间，膜电位会怎样变化？
-- A) 变得更负（如 -90 mV）
-- B) 保持不变
-- C) 趋近 0 mV
-- D) 飙升到 +30 mV
+**5.** What is the key difference between ion channels (离子通道) and ion pumps (离子泵)?
+- A) Channels are proteins but pumps are lipids
+- B) Channels require ATP; pumps do not
+- C) Channels allow passive ion flow down gradients; pumps use ATP to move ions against gradients
+- D) Channels exist only in neurons; pumps exist in all cell types
 
 <details>
 <summary>答案与解析</summary>
 
 **答案：C**
-
-阻断钠钾泵后，离子梯度无法维持。Na⁺ 和 K⁺ 会通过通道缓慢泄漏并最终平衡（equilibrate）。没有浓度梯度 → 没有电化学驱动力 → 电压趋近 0 mV。这就是为什么 ouabain 是致命毒药。
+Ion channels are passive — ions flow down their concentration gradient without energy input, like water flowing downhill. Ion pumps are active — they use ATP to force ions against their concentration gradient, like pumping water uphill. The professor's core metaphor: "Pumps charge the battery (给电池充电); channels discharge it for signaling (放电用于信号传递)." Both are membrane-spanning proteins.
 </details>
 
 ---
 
-### Q7. 一个突变导致神经元的 voltage-gated K⁺ channels 完全无法工作。动作电位会怎样？
-- A) 完全无法产生动作电位
-- B) 动作电位正常上升，但无法快速回到静息电位
-- C) 动作电位的幅度会更小
-- D) 动作电位会变得更快
+**6.** During an action potential (动作电位), what causes the rapid rising phase from -70 mV to +30 mV?
+- A) K+ rushing out of the cell
+- B) A positive feedback loop: depolarization opens voltage-gated Na+ channels, Na+ rushes in, causing more depolarization
+- C) The Na+/K+ pump working at maximum speed
+- D) Ca2+ entering through leak channels
 
 <details>
 <summary>答案与解析</summary>
 
 **答案：B**
-
-Voltage-gated Na⁺ channels 仍然正常工作，所以动作电位的上升（depolarization）阶段不受影响。但没有 voltage-gated K⁺ channels → K⁺ 无法快速外流 → repolarization 变得非常缓慢 → 动作电位会停在去极化状态很久才慢慢恢复。这会导致癫痫样活动，因为神经元无法快速再次发射。
+The rising phase is driven by a positive feedback loop (正反馈环路): when the membrane reaches threshold (阈值, ~-50 mV), voltage-gated Na+ channels (电压门控钠通道) open, allowing Na+ to rush in. This further depolarizes the membrane, opening even more Na+ channels, which lets in even more Na+, causing an explosive spike. The entire rise from -70 mV to +30 mV (~100 mV change) occurs in less than 1 millisecond. Hodgkin & Huxley first recorded this using the squid giant axon (枪乌贼巨轴突).
 </details>
 
 ---
 
-### Q8. 为什么动作电位沿轴突只能单向传播，不会往回走？
-- A) 轴突的物理结构只允许单向传导
-- B) 刚发射过的区域处于 refractory period，Na⁺ 通道失活无法再次打开
-- C) K⁺ 通道阻挡了逆向传播
-- D) 髓鞘只允许单向通过
+**7.** The action potential is terminated by two simultaneous mechanisms. Which answer correctly identifies BOTH?
+- A) Na+ channel closure and K+ channel closure
+- B) Na+ channel inactivation (ball-and-chain) and delayed opening of voltage-gated K+ channels
+- C) The Na+/K+ pump reversing and Ca2+ influx
+- D) Cl- influx and Na+ channel reopening
 
 <details>
 <summary>答案与解析</summary>
 
 **答案：B**
-
-动作电位在某点发射后，该点的 Na⁺ 通道进入 inactivated 状态（不应期），短时间内无法再次被激活。所以当下一段轴突被激活时，电流虽然也会向后扩散，但后方已经处于 refractory period 的区域无法响应。信号只能向前方尚处于静息状态的区域传播。
+Two mechanisms work together to terminate the action potential: (1) Na+ channel inactivation (Na+通道失活) — about 1 ms after opening, a ball-shaped structure (ball-and-chain model / 球链模型) swings into and blocks the channel pore from the inside. This is NOT the same as channel closure — inactivation and closure are two distinct conformational states. (2) Voltage-gated K+ channels (电压门控K+通道) open with a deliberate delay. When they open, K+ rushes out, carrying positive charge away and causing repolarization (复极化). The delayed K+ channel closing also produces the undershoot / afterhyperpolarization (下冲).
 </details>
 
 ---
 
-### Q9. 有髓鞘的轴突比无髓鞘的快 10 倍以上，主要原因是什么？
-- A) 髓鞘给离子提供额外的推力
-- B) 髓鞘增加了 Na⁺ 通道的数量
-- C) 髓鞘作为绝缘体防止电流泄漏，动作电位在 nodes of Ranvier 之间跳跃式传导
-- D) 髓鞘降低了 action potential threshold
+**8.** A patient is diagnosed with Multiple Sclerosis (MS / 多发性硬化症). What is the primary cellular-level problem, and what is its consequence for neural signaling?
+- A) Loss of Na+/K+ pumps; resting potential collapses
+- B) Destruction of myelin (髓鞘); action potential conduction slows dramatically or fails
+- C) Overproduction of neurotransmitters; synaptic signaling becomes excessive
+- D) Death of all glial cells; neurons lose structural support
 
 <details>
 <summary>答案与解析</summary>
 
-**答案：C**
-
-髓鞘（myelin）是绝缘体，防止离子泄漏。动作电位不需要逐点传播，而是在暴露的 Nodes of Ranvier 处重新生成，在髓鞘段快速「滑行」。这种跳跃式传导叫做 saltatory conduction（拉丁语 saltare = 跳舞），速度可达 100 m/s（>200 mph）。
+**答案：B**
+Multiple Sclerosis is an autoimmune disease (自身免疫疾病) where the immune system attacks and destroys myelin (髓鞘), the insulating sheath around axons. Myelin enables saltatory conduction (跳跃式传导), where the action potential "jumps" between Nodes of Ranvier (朗飞结) at speeds up to ~100 m/s. Without myelin, conduction slows to <10 m/s or fails entirely, leading to muscle weakness, sensory disturbances, and potentially paralysis. Myelin is produced by oligodendrocytes (少突胶质细胞) in the CNS and Schwann cells (施万细胞) in the PNS.
 </details>
 
 ---
 
-## 思考题 Thinking Question
+## 简答题 Short Answer
 
-### Q10. 教授提到，神经元本质上就是一块「电池」。请用你自己的话解释：
-
-1. 是什么给这块「电池」充电的？
-2. 这块电池储存的能量是用来做什么的？
-3. 如果电池「没电了」（电压变为 0），神经元会怎样？
+**9.** The professor described the refractory period (不应期) as serving two critical functions for action potential propagation. Explain both functions and the molecular basis (which channel state is responsible).
 
 <details>
 <summary>参考答案</summary>
 
-1. **Na⁺/K⁺ ATPase（钠钾泵）** 给电池充电——它消耗 ATP，持续将 Na⁺ 泵出、K⁺ 泵入，建立并维持离子浓度梯度。这个浓度梯度通过半透膜（leak K⁺ channels）转化为电压差（约 -65 mV）。
+The refractory period lasts approximately 1-2 milliseconds after an action potential fires. During this time, the neuron absolutely cannot fire again because Na+ channels are stuck in the **inactivated state** (失活状态) — the ball-and-chain blocks the pore, and even if the membrane reaches threshold again, the channels cannot reopen. They must first return to the closed state before they can be reactivated.
 
-2. 储存的电能用于 **信号传递**——当条件满足（达到 threshold），这个储存的能量以 **action potential** 的形式释放，产生快速的电信号沿轴突传播，最终在突触处将信息传递给下一个神经元。
+The two critical functions are:
 
-3. 如果电压变为 0（如被 ouabain 毒素阻断钠钾泵），神经元 **无法产生动作电位**，无法发出信号，相当于「死了」。这就是为什么 ouabain 是致命毒药，也是为什么钠钾泵消耗你每天约 10% 的总能量——维持这块电池的充电状态是生存的基本需求。
+1. **Unidirectional propagation (单向传导)**: The action potential can only travel forward along the axon, never backward. The membrane segment that just fired is refractory and cannot be re-excited, even though current spreads in both directions. The professor compared this to falling dominoes — a domino that has already fallen cannot fall again until someone stands it back up (Na+ channels recover from inactivation). This also resembles a burning fuse — the burned portion cannot reignite.
+
+2. **Limiting maximum firing rate (限制最大发放频率)**: The refractory period sets an upper bound on how fast a neuron can fire. However, some specialized neurons — such as those in the auditory system — can still achieve firing rates up to 500 Hz (500 times per second).
 </details>
 
 ---
 
-## 成绩追踪
+**10.** The professor said that neurons are NOT simple wires — they are "computational devices." Explain what this means, using the concepts of signal transformation, the Na+/K+ pump as a battery charger, and ion channels as the discharge mechanism.
 
-| 题号 | 正确? | 备注 |
-|------|--------|------|
-| Q1 | | |
-| Q2 | | |
-| Q3 | | |
-| Q4 | | |
-| Q5 | | |
-| Q6 | | |
-| Q7 | | |
-| Q8 | | |
-| Q9 | | |
-| Q10 | | 开放题 |
+<details>
+<summary>参考答案</summary>
+
+Neurons **transform** information rather than passively relaying it. A retinal neuron converts light into electrical signals; a skin mechanoreceptor converts physical pressure into electrical signals; a cortical neuron converts thousands of synaptic inputs into a new pattern of action potential outputs. This transformation IS computation (计算).
+
+The Na+/K+ ATPase pump (钠钾泵) acts as the "battery charger": it consumes ATP to pump 3 Na+ out and 2 K+ in per cycle, maintaining steep ionic concentration gradients across the membrane. These gradients, combined with the selective permeability of leak K+ channels (漏钾通道), produce the resting membrane potential of about -65 mV — this is the stored energy of the "battery."
+
+Ion channels are the "discharge mechanism": when the neuron receives sufficient input to reach threshold (阈值, ~-50 mV), voltage-gated Na+ channels open, and the stored electrochemical energy is released as an action potential (动作电位) — a rapid, all-or-none (全或无) electrical spike that propagates along the axon to communicate with other neurons. Without the pump continuously recharging the battery (as demonstrated by the lethal effects of ouabain / 乌本苷, which blocks the pump), the gradients would collapse and the neuron could not signal at all.
+</details>
+
+---

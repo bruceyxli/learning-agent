@@ -203,8 +203,6 @@ Brief explanation in English
 5. **嵌入 Slides 到 Notes**：
    - 使用 PyMuPDF 将 PDF 转换为 PNG 图片
    - 图片保存到 `notes/images/lecXX/` 文件夹
-   - 在 notes markdown 文件末尾添加 `## Slides 课件` 章节
-   - 使用 `<details>` 标签折叠显示，避免笔记过长
    - 转换命令：
      ```python
      import fitz
@@ -213,6 +211,23 @@ Brief explanation in English
          pix = page.get_pixmap(matrix=fitz.Matrix(2, 2))
          pix.save(f"slide-{i+1:02d}.png")
      ```
+
+6. **Inline Slides 嵌入知识点**：
+   - 在每个知识点章节中，嵌入对应的 slide 图片（inline）
+   - 读取 slide 图片内容，判断与哪个知识点对应
+   - 在知识点标题下方、中文解释之前插入对应 slides
+   - 格式：
+     ```markdown
+     ### N. [知识点名称]
+
+     > 📑 **Slides X-Y**
+     > ![Slide X](images/lecXX/slide-XX.png)
+     > ![Slide Y](images/lecXX/slide-YY.png)
+
+     **中文解释**：
+     ...
+     ```
+   - 同时在笔记末尾保留折叠的完整 Slides 章节作为参考
 
 ---
 

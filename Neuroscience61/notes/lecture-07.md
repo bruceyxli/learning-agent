@@ -11,6 +11,11 @@
 
 ### 1. Autonomic Nervous System (ANS) — Definition & Functions / 自主神经系统的定义与功能
 
+> 📑 **Slides 2-4**
+> ![Slide 2](images/lec07/slide-02.png)
+> ![Slide 3](images/lec07/slide-03.png)
+> ![Slide 4](images/lec07/slide-04.png)
+
 **中文解释**：
 自主神经系统（ANS）是**外周神经系统（PNS）**的一个分支，负责调节那些通常**不受意识控制**的身体功能。它控制的目标包括：
 
@@ -47,6 +52,9 @@ The **fundamental purpose** of the ANS is to maintain **homeostasis** — keepin
 ---
 
 ### 2. Three Divisions of the ANS / 自主神经系统的三个分支
+
+> 📑 **Slide 5**
+> ![Slide 5](images/lec07/slide-05.png)
 
 **中文解释**：
 ANS 分为三个分支：
@@ -96,6 +104,11 @@ The two main systems (sympathetic and parasympathetic) are in constant **antagon
 ---
 
 ### 3. ANS Architecture — Effector Cells & Neural Circuitry / 自主神经系统的基本架构
+
+> 📑 **Slides 6-7, 11**
+> ![Slide 6](images/lec07/slide-06.png)
+> ![Slide 7](images/lec07/slide-07.png)
+> ![Slide 11](images/lec07/slide-11.png)
 
 **中文解释**：
 ANS 的电路结构并不复杂，从输出端（效应器）到输入端（大脑）可以分层理解：
@@ -152,6 +165,11 @@ Sensory input (see/hear threat) → Emotional processing (amygdala / insula) →
 
 ### 4. Dual Innervation / 双重神经支配
 
+> 📑 **Slides 8-10**
+> ![Slide 8](images/lec07/slide-08.png)
+> ![Slide 9](images/lec07/slide-09.png)
+> ![Slide 10](images/lec07/slide-10.png)
+
 **中文解释**：
 ANS 最关键的设计原则之一是**双重神经支配 (dual innervation)**——几乎所有器官**同时**受到交感神经和副交感神经的调控，例外情况很少。
 
@@ -189,6 +207,10 @@ Key points:
 ---
 
 ### 5. Homeostasis & Negative Feedback / 体内稳态与负反馈
+
+> 📑 **Slides 13-14**
+> ![Slide 13](images/lec07/slide-13.png)
+> ![Slide 14](images/lec07/slide-14.png)
 
 **中文解释**：
 **体内稳态 (Homeostasis)** 是 ANS 的核心目标——让各项生理指标维持在一个"设定值 (set point)"附近的狭小范围内。
@@ -234,6 +256,10 @@ In the ANS, **it is essentially 100% negative feedback**.
 ---
 
 ### 6. Baroreceptor Reflex / 压力感受器反射
+
+> 📑 **Slides 12, 15**
+> ![Slide 12](images/lec07/slide-12.png)
+> ![Slide 15](images/lec07/slide-15.png)
 
 **中文解释**：
 压力感受器反射是 ANS 维持稳态的**经典教科书级案例**——它的功能是将血压尽可能维持在约 **120/80 mmHg** 的设定值附近。
@@ -309,6 +335,9 @@ Lying down → jump up → blood drops due to gravity → brief drop in cerebral
 
 ### 7. Neuromodulatory Systems — Concept / 神经调质系统——概念
 
+> 📑 **Slide 23**
+> ![Slide 23](images/lec07/slide-23.png)
+
 **中文解释**：
 从外周的 ANS 转入中枢神经系统（CNS），我们来看**神经调质系统 (neuromodulatory systems)**。
 
@@ -354,6 +383,9 @@ This is why degeneration of these systems is so devastating — e.g., loss of do
 
 ### 8. Acetylcholine (ACh) in the CNS / 乙酰胆碱在中枢神经系统中的作用
 
+> 📑 **Slide 17**
+> ![Slide 17](images/lec07/slide-17.png)
+
 **中文解释**：
 乙酰胆碱 (ACh) 在中枢神经系统中的功能与外周完全不同——它与**大脑觉醒 (brain arousal)** 密切相关。
 
@@ -388,6 +420,10 @@ Acetylcholine (ACh) has entirely different functions in the CNS than in the PNS 
 ---
 
 ### 9. Serotonin / 血清素（5-羟色胺）
+
+> 📑 **Slides 18-19**
+> ![Slide 18](images/lec07/slide-18.png)
+> ![Slide 19](images/lec07/slide-19.png)
 
 **中文解释**：
 **来源**：**中缝核 (Raphe nuclei)** —— 脑干中的一串小神经核团，和其他调质系统一样，轴突投射到整个大脑
@@ -435,6 +471,10 @@ Starting from tryptophan (an amino acid in our diet), two enzymatic steps produc
 ---
 
 ### 10. Dopamine / 多巴胺
+
+> 📑 **Slides 20-21**
+> ![Slide 20](images/lec07/slide-20.png)
+> ![Slide 21](images/lec07/slide-21.png)
 
 **中文解释**：
 多巴胺是最"明星"的神经递质之一，与**运动控制**和**奖赏 (reward)** 密切相关。
@@ -525,6 +565,9 @@ These are collectively called **catecholamines** or **monoamines**.
 
 ### 11. Norepinephrine (Noradrenaline) / 去甲肾上腺素
 
+> 📑 **Slide 22**
+> ![Slide 22](images/lec07/slide-22.png)
+
 **中文解释**：
 去甲肾上腺素在中枢神经系统中的名称常用 **norepinephrine**（在外周常叫 noradrenaline/adrenaline，它们是同义词）。
 
@@ -563,6 +606,10 @@ Norepinephrine is often called **norepinephrine** in the CNS context (noradrenal
 ---
 
 ### 12. Peptide Neurotransmitters — Endorphins / 肽类神经递质——内啡肽
+
+> 📑 **Slides 24-25**
+> ![Slide 24](images/lec07/slide-24.png)
+> ![Slide 25](images/lec07/slide-25.png)
 
 **中文解释**：
 除了氨基酸类递质（谷氨酸、GABA）和单胺类递质（多巴胺、血清素等），还有一大类**肽类神经递质 (peptide neurotransmitters)**。
@@ -619,6 +666,9 @@ Beyond amino acid transmitters (glutamate, GABA) and monoamines (dopamine, serot
 
 ### 13. Neurotransmitter Receptor Types — Summary / 神经递质受体类型总结
 
+> 📑 **Slide 26**
+> ![Slide 26](images/lec07/slide-26.png)
+
 **中文解释**：
 几乎所有主要的神经递质都同时拥有**离子型 (ionotropic)** 和**代谢型 (metabotropic / GPCR)** 受体，但有些偏向其中一类：
 
@@ -671,6 +721,16 @@ Nearly all major neurotransmitters have both **ionotropic** and **metabotropic (
 ---
 
 ### 14. Epilepsy — Mechanism, Diagnosis & Treatment / 癫痫——机制、诊断与治疗
+
+> 📑 **Slides 29-31, 34, 36-38, 40-41**
+> ![Slide 29](images/lec07/slide-29.png)
+> ![Slide 30](images/lec07/slide-30.png)
+> ![Slide 31](images/lec07/slide-31.png)
+> ![Slide 34](images/lec07/slide-34.png)
+> ![Slide 36](images/lec07/slide-36.png)
+> ![Slide 38](images/lec07/slide-38.png)
+> ![Slide 40](images/lec07/slide-40.png)
+> ![Slide 41](images/lec07/slide-41.png)
 
 **中文解释**：
 

@@ -11,6 +11,12 @@
 
 ### 1. Ethanol (Alcohol) / 乙醇（酒精）
 
+> 📑 **Slides 3-6**
+> ![Slide 3](images/lec09/slide-03.png)
+> ![Slide 4](images/lec09/slide-04.png)
+> ![Slide 5](images/lec09/slide-05.png)
+> ![Slide 6](images/lec09/slide-06.png)
+
 **中文解释**：
 乙醇是地球上使用最广泛的镇静类药物（sedative），几乎所有人类文化都使用它。它由一种名为酿酒酵母（Saccharomyces cerevisiae）的酵母通过发酵糖类产生——这种酵母无处不在，野生酵母漂浮在空气中，落到水果上就会自发发酵。掉落的水果腐烂发酵产生乙醇，这就是酒的起源。
 
@@ -54,6 +60,10 @@ Side note: *Saccharomyces cerevisiae* is a critical model organism in molecular 
 
 ### 2. Barbiturates / 巴比妥类药物
 
+> 📑 **Slides 7-8**
+> ![Slide 7](images/lec09/slide-07.png)
+> ![Slide 8](images/lec09/slide-08.png)
+
 **中文解释**：
 巴比妥类药物包括戊巴比妥（pentobarbital）和苯巴比妥（phenobarbital），是非常强效的镇静药物，临床上用于镇静和麻醉。但它们有一个严重的缺点：**治疗指数很低**（therapeutic index low），也就是说有效剂量与致死剂量之间的安全范围很窄。这意味着需要高度训练的麻醉师才能安全使用。
 
@@ -95,6 +105,13 @@ At extreme doses, barbiturates are used for euthanasia and capital punishment, a
 
 ### 3. Benzodiazepines / 苯二氮卓类药物
 
+> 📑 **Slides 9-12, 16**
+> ![Slide 9](images/lec09/slide-09.png)
+> ![Slide 10](images/lec09/slide-10.png)
+> ![Slide 11](images/lec09/slide-11.png)
+> ![Slide 12](images/lec09/slide-12.png)
+> ![Slide 16](images/lec09/slide-16.png)
+
 **中文解释**：
 苯二氮卓类药物包括安定（Valium）、氯硝西泮（Klonopin）和阿普唑仑（Xanax），以及唑吡坦（Ambien/Zolpidem，一种催眠药）。它们与巴比妥类非常相似，都是 GABA-A 受体的**变构调节剂**，但有一个关键优势：**治疗指数更高**——安全范围更宽，不那么容易致死。
 
@@ -131,6 +148,10 @@ Important distinction — **direct agonist vs. allosteric modulator**:
 ---
 
 ### 4. Key Mechanism of Sedative-Hypnotics: Prolonged GABA Channel Opening / 镇静催眠药的核心机制：延长 GABA 通道开放时间
+
+> 📑 **Slides 19-20**
+> ![Slide 19](images/lec09/slide-19.png)
+> ![Slide 20](images/lec09/slide-20.png)
 
 **中文解释**：
 所有镇静-催眠药物的核心机制可以用一句话概括：**它们都通过促进或增强 GABA 在中枢神经系统中的抑制作用来发挥效果**。
@@ -193,6 +214,10 @@ This is arguably one of the **best-understood drug mechanisms** at the molecular
 
 ### 5. Inhalation Anesthetics / 吸入麻醉剂
 
+> 📑 **Slides 13-14**
+> ![Slide 13](images/lec09/slide-13.png)
+> ![Slide 14](images/lec09/slide-14.png)
+
 **中文解释**：
 吸入麻醉剂是气态的麻醉药物，如氟烷（halothane）和七氟醚（sevoflurane）。它们的作用机制与前面的镇静催眠药类似：
 - **增强 GABA 受体**（与巴比妥类/苯二氮卓类相同的效果）
@@ -235,6 +260,12 @@ If respiratory problems arise:
 ---
 
 ### 6. Cocaine / 可卡因
+
+> 📑 **Slides 21, 23, 25-26**
+> ![Slide 21](images/lec09/slide-21.png)
+> ![Slide 23](images/lec09/slide-23.png)
+> ![Slide 25](images/lec09/slide-25.png)
+> ![Slide 26](images/lec09/slide-26.png)
 
 **中文解释**：
 可卡因来自南美洲的古柯植物（coca plant），结构复杂，是一个大分子。传统上，南美原住民咀嚼古柯叶获得低剂量的可卡因，具有兴奋、提神、帮助适应高海拔等治疗效果。最初被发现可作为极好的**局部麻醉剂**（阻断钠通道），这是其最早的医学应用。
@@ -313,6 +344,11 @@ Why do plants produce these drugs? Likely as a **defense mechanism against insec
 
 ### 7. Amphetamine & Methamphetamine / 安非他明与甲基安非他明
 
+> 📑 **Slides 34-36**
+> ![Slide 34](images/lec09/slide-34.png)
+> ![Slide 35](images/lec09/slide-35.png)
+> ![Slide 36](images/lec09/slide-36.png)
+
 **中文解释**：
 安非他明（amphetamine）和甲基安非他明（methamphetamine, 冰毒）也作用于多巴胺系统，但与可卡因有一个关键区别：
 
@@ -365,6 +401,10 @@ Amphetamine is highly addictive because it directly drives dopamine leakage into
 ---
 
 ### 8. Methylphenidate (Ritalin / Concerta) / 哌甲酯（利他林/专注达）
+
+> 📑 **Slides 34, 36**
+> ![Slide 34](images/lec09/slide-34.png)
+> ![Slide 36](images/lec09/slide-36.png)
 
 **中文解释**：
 哌甲酯（methylphenidate），商品名利他林（Ritalin）或专注达（Concerta），与安非他明的作用方式类似——也作用于多巴胺系统，也可以逆转或阻断多巴胺转运蛋白。事实上，利他林本身也可以被滥用，因为它的作用机制与安非他明基本相同。
@@ -430,6 +470,12 @@ A related complexity — **delayed onset**:
 ---
 
 ### 9. Opioids / Morphine / 阿片类药物 / 吗啡
+
+> 📑 **Slides 37, 40, 42-43**
+> ![Slide 37](images/lec09/slide-37.png)
+> ![Slide 40](images/lec09/slide-40.png)
+> ![Slide 42](images/lec09/slide-42.png)
+> ![Slide 43](images/lec09/slide-43.png)
 
 **中文解释**：
 阿片类药物来源于罂粟花（opium poppy），其中的活性成分吗啡（morphine）可能是人类医学史上**最重要的药物之一**（与麻醉剂并列）。吗啡大约在 19 世纪初被首次分离提纯，是已知最早的纯化精神活性化学物质之一。
@@ -510,6 +556,11 @@ The endogenous activators of opioid receptors are **neuropeptides** — long cha
 
 ### 10. Fentanyl / 芬太尼
 
+> 📑 **Slides 44-45, 48**
+> ![Slide 44](images/lec09/slide-44.png)
+> ![Slide 45](images/lec09/slide-45.png)
+> ![Slide 48](images/lec09/slide-48.png)
+
 **中文解释**：
 芬太尼（fentanyl）是一种**合成阿片类药物**（synthetic opioid），与传统阿片类有两个关键不同点：
 
@@ -574,6 +625,10 @@ The core mechanism of all opioid overdose deaths is **respiratory suppression** 
 ---
 
 ### 11. Naloxone (Narcan) / 纳洛酮
+
+> 📑 **Slides 49-50**
+> ![Slide 49](images/lec09/slide-49.png)
+> ![Slide 50](images/lec09/slide-50.png)
 
 **中文解释**：
 纳洛酮（naloxone），商品名 Narcan，是一种**救命性药物**——阿片受体的**拮抗剂（antagonist）**。
@@ -647,6 +702,12 @@ A similar drug exists for alcohol — it disrupts alcohol's reward pathway, givi
 ---
 
 ### 12. Cannabinoids / THC / 大麻素
+
+> 📑 **Slides 53, 55-57**
+> ![Slide 53](images/lec09/slide-53.png)
+> ![Slide 55](images/lec09/slide-55.png)
+> ![Slide 56](images/lec09/slide-56.png)
+> ![Slide 57](images/lec09/slide-57.png)
 
 **中文解释**：
 大麻（cannabis / marijuana）来自中亚，已被人类栽培数千年。大麻的活性成分被称为大麻素（cannabinoids），其中最主要的是 **THC（Δ⁹-四氢大麻酚，Delta-9-tetrahydrocannabinol）**。
@@ -737,6 +798,11 @@ THC 的亲脂性就像一个穿着油性雨衣的人——他可以轻松穿过�
 ---
 
 ### 13. Endocannabinoid System & Retrograde Transmission / 内源性大麻素系统与逆行传递
+
+> 📑 **Slides 59-61**
+> ![Slide 59](images/lec09/slide-59.png)
+> ![Slide 60](images/lec09/slide-60.png)
+> ![Slide 61](images/lec09/slide-61.png)
 
 **中文解释**：
 这是本节课中可能**最令人兴奋的知识点**——内源性大麻素（endocannabinoids）及其完全不同于传统突触传递的机制。这个系统由教授的博士导师发现。

@@ -11,6 +11,9 @@
 
 ### 1. Drugs as Chemicals / Pharmacon — 药物即化学物质
 
+> 📑 **Slide 1**
+> ![Slide 1](images/lec08/slide-01.png)
+
 **中文解释**：
 在神经科学中，"药物"特指**神经活性 (neuroactive)** 或**精神活性 (psychoactive)** 的小分子化合物——它们在极低浓度下就能对神经系统产生巨大影响。这就是所谓的**效力 (potency)**：越少的剂量就能产生效果，药物越"potent"。
 
@@ -43,6 +46,9 @@ The word "pharmacon," from which pharmacology derives, means both **medicine and
 ---
 
 ### 2. Therapeutic Index / 治疗指数
+
+> 📑 **Slide 2**
+> ![Slide 2](images/lec08/slide-02.png)
 
 **中文解释**：
 **治疗指数 (Therapeutic Index, TI)** 是衡量一种药物安全性的关键指标，定义为：
@@ -79,6 +85,9 @@ For Botox: therapeutic dose ~5 ng, lethal dose ~100 ng → TI = 20 (very low, me
 
 ### 3. Paracelsus — "剂量决定毒性" / 帕拉塞尔苏斯
 
+> 📑 **Slide 3**
+> ![Slide 3](images/lec08/slide-03.png)
+
 **中文解释**：
 **帕拉塞尔苏斯 (Paracelsus)** 是 16 世纪的瑞士医生，被认为是药理学的奠基人之一。他提出了一个至今仍是药理学核心的原则：
 
@@ -102,6 +111,13 @@ This insight fundamentally reframed how we think about substances: there is no s
 ---
 
 ### 4. Blood-Brain Barrier (BBB) / 血脑屏障
+
+> 📑 **Slides 5-9**
+> ![Slide 5](images/lec08/slide-05.png)
+> ![Slide 6](images/lec08/slide-06.png)
+> ![Slide 7](images/lec08/slide-07.png)
+> ![Slide 8](images/lec08/slide-08.png)
+> ![Slide 9](images/lec08/slide-09.png)
 
 **中文解释**：
 **血脑屏障 (Blood-Brain Barrier, BBB)** 是大脑中血管内皮细胞之间形成的一道极其严密的屏障，是理解为什么某些药物能影响大脑、而大多数不能的关键。
@@ -145,6 +161,13 @@ The BBB is one of the **two biggest challenges** in designing brain-targeting dr
 ---
 
 ### 5. Tetrodotoxin (TTX) / 河豚毒素
+
+> 📑 **Slides 10-12, 14-15**
+> ![Slide 10](images/lec08/slide-10.png)
+> ![Slide 11](images/lec08/slide-11.png)
+> ![Slide 12](images/lec08/slide-12.png)
+> ![Slide 14](images/lec08/slide-14.png)
+> ![Slide 15](images/lec08/slide-15.png)
 
 **中文解释**：
 **河豚毒素 (Tetrodotoxin, TTX)** 是从河豚 (puffer fish / fugu) 中发现的一种极其强效的毒素，也是实验室中常用的研究工具。它可能由与河豚共生的细菌产生。
@@ -204,6 +227,11 @@ The BBB is one of the **two biggest challenges** in designing brain-targeting dr
 
 ### 6. Saxitoxin / 石房蛤毒素
 
+> 📑 **Slides 17-19**
+> ![Slide 17](images/lec08/slide-17.png)
+> ![Slide 18](images/lec08/slide-18.png)
+> ![Slide 19](images/lec08/slide-19.png)
+
 **中文解释**：
 **石房蛤毒素 (Saxitoxin)** 是另一种强效的 Na⁺ 通道阻断剂，与 TTX 有类似的作用机制但来源完全不同。
 
@@ -252,6 +280,10 @@ The BBB is one of the **two biggest challenges** in designing brain-targeting dr
 
 ### 7. Batrachotoxin / 箭毒蛙毒素
 
+> 📑 **Slides 20-21**
+> ![Slide 20](images/lec08/slide-20.png)
+> ![Slide 21](images/lec08/slide-21.png)
+
 **中文解释**：
 **箭毒蛙毒素 (Batrachotoxin)** 是第三种作用于电压门控 Na⁺ 通道的天然毒素，来自南美洲。
 
@@ -290,6 +322,9 @@ The BBB is one of the **two biggest challenges** in designing brain-targeting dr
 ---
 
 ### 8. Cocaine as Local Anesthetic / 可卡因作为局部麻醉剂
+
+> 📑 **Slide 22**
+> ![Slide 22](images/lec08/slide-22.png)
 
 **中文解释**：
 **可卡因 (Cocaine)** 最初被南美原住民发现并使用，它是**第一种被发现并临床使用的局部麻醉剂 (local anesthetic)**。
@@ -333,6 +368,11 @@ The BBB is one of the **two biggest challenges** in designing brain-targeting dr
 ---
 
 ### 9. Acetylcholine Receptors: Nicotinic vs Muscarinic / 乙酰胆碱受体：烟碱型 vs 毒蕈碱型
+
+> 📑 **Slides 23-25**
+> ![Slide 23](images/lec08/slide-23.png)
+> ![Slide 24](images/lec08/slide-24.png)
+> ![Slide 25](images/lec08/slide-25.png)
 
 **中文解释**：
 **乙酰胆碱 (Acetylcholine, ACh)** 在神经系统中有广泛的作用：
@@ -435,6 +475,10 @@ ACh receptors fall into two major classes:
 
 ### 10. Agonists vs Antagonists / 激动剂 vs 拮抗剂
 
+> 📑 **Slides 23-24**
+> ![Slide 23](images/lec08/slide-23.png)
+> ![Slide 24](images/lec08/slide-24.png)
+
 **中文解释**：
 这是药理学中最基本的一对术语：
 
@@ -481,6 +525,11 @@ These are the most fundamental terms in pharmacology:
 ---
 
 ### 11. Caffeine / 咖啡因
+
+> 📑 **Slides 27, 29-30**
+> ![Slide 27](images/lec08/slide-27.png)
+> ![Slide 29](images/lec08/slide-29.png)
+> ![Slide 30](images/lec08/slide-30.png)
 
 **中文解释**：
 **咖啡因 (Caffeine)** 是全世界**使用最广泛的精神活性药物**——据估计约 50% 的人类每天摄入咖啡因。
@@ -536,6 +585,11 @@ These are the most fundamental terms in pharmacology:
 ---
 
 ### 12. Nicotine / 尼古丁
+
+> 📑 **Slides 31-32, 34**
+> ![Slide 31](images/lec08/slide-31.png)
+> ![Slide 32](images/lec08/slide-32.png)
+> ![Slide 34](images/lec08/slide-34.png)
 
 **中文解释**：
 **尼古丁 (Nicotine)** 是全世界**第三大**精神活性药物（仅次于咖啡因和酒精），存在于烟草 (tobacco) 中，通常通过吸烟摄入。
