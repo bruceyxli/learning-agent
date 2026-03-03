@@ -62,6 +62,12 @@
 - **Topics**: Synaptic plasticity, embryonic development, neural tube, genome/transcription factors, neural progenitor cells, growth cones, cytoskeleton, Sperry's chemoaffinity hypothesis, nerve growth factors, synaptogenesis, myelination
 - **获取日期**: 2026-02-21
 
+### Lecture 12: Vision 1 — From Light to Neural Code
+- **Slides**: [Lecture #12_Vision1.pdf](Lecture%20%2312_Vision1.pdf)
+- **Transcript**: N/A
+- **Topics**: Vision as inference (not recording), visual illusions, eye anatomy (cornea, lens, retina, fovea, blind spot), photoreceptors (rods vs cones), phototransduction, trichromatic color vision, qualia, retinal layers (photoreceptors → bipolar → RGCs), center-surround receptive fields, contralateral connectivity (optic chiasm), LGN, primary visual cortex (V1), retinotopic map, Hubel & Wiesel experiments, orientation selectivity, direction selectivity
+- **获取日期**: 2026-03-03
+
 ## Sections
 
 ### Section 1

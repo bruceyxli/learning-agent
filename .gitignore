@@ -12,9 +12,5 @@ desktop.ini
 *~
 nul
 
-# Large binary files
-**/notes/images/
-**/materials/slides/*.pdf
-
 # Unprocessed raw files
 **/unprocessed/
