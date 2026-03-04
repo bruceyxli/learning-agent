@@ -1,6 +1,6 @@
 # 学习进度 Learning Progress
 
-> 最后更新: 2026-02-09
+> 最后更新: 2026-03-03
 
 ---
 
@@ -8,20 +8,31 @@
 
 | 课程 | 当前进度 | 下次学习 | 下次复习 |
 |------|---------|---------|---------|
-| CS164 编译器 | Lecture 1/? | Lecture 2-3: Lexical Analysis | 2026-02-06 |
-| CS186 数据库系统 | Lecture 6/26 | Lecture 7: B+ Tree Refinements | 2026-02-10 |
+| CS164 编译器 | Lecture 8/? | Lecture 9+ (TBD) | 2026-03-06 |
+| CS186 数据库系统 | Lecture 11/26 | Lecture 12 | 2026-03-06 |
+| Neuroscience 61 神经科学 | Lecture 12/? | Lecture 13 | 2026-03-06 |
 
 ---
 
 ## 待复习 Need Review
 
-- [ ] CS164 Lecture 1 - Introduction (复习日期: 2026-02-06)
-- [ ] CS186 Lecture 1 - SQL I (复习日期: 2026-02-06)
-- [ ] CS186 Lecture 2 - SQL II (复习日期: 2026-02-06)
-- [ ] CS186 Lecture 3 - Disks, Buffers, Files (复习日期: 2026-02-06)
-- [ ] CS186 Lecture 4 - Cost Models & Indexes (复习日期: 2026-02-12)
-- [ ] CS186 Lecture 5 - B+ Tree Indexes (复习日期: 2026-02-12)
-- [ ] CS186 Lecture 6 - Index Extensions & Costs (复习日期: 2026-02-12)
+### CS164 编译器
+- [ ] Lecture 1 - Introduction (复习日期: 2026-03-06)
+- [ ] Lecture 2-3 - Lexical Analysis (复习日期: 2026-03-06)
+- [ ] Lecture 4 - Intro to Parsing (复习日期: 2026-03-06)
+- [ ] Lecture 5-6 - Top-Down Parsing (复习日期: 2026-03-06)
+- [ ] Lecture 7-8 - Bottom-Up Parsing (复习日期: 2026-03-06)
+
+### CS186 数据库系统
+- [ ] Lecture 7 - Spatial Indexes (复习日期: 2026-03-06)
+- [ ] Lecture 8 - Buffer Management (复习日期: 2026-03-06)
+- [ ] Lecture 9 - Sort & Hash (复习日期: 2026-03-10)
+- [ ] Lecture 10 - Joins (复习日期: 2026-03-10)
+- [ ] Lecture 11 - Iterators & Relational Algebra (复习日期: 2026-03-10)
+
+### Neuroscience 61 神经科学
+- [ ] Lecture 10 - (复习日期: 2026-03-06)
+- [ ] Lecture 12 - (复习日期: 2026-03-10)
 
 ---
 
@@ -29,6 +40,10 @@
 
 ### CS164 编译器
 - [x] Lecture 1: Introduction - 编译器架构与历史 ✅
+- [x] Lecture 2-3: Lexical Analysis - 词法分析 ✅
+- [x] Lecture 4: Intro to Parsing - 解析入门 ✅
+- [x] Lecture 5-6: Top-Down Parsing - 自顶向下解析 ✅
+- [x] Lecture 7-8: Bottom-Up Parsing - 自底向上解析 ✅
 
 ### CS186 数据库系统
 - [x] Lecture 1: SQL I - 基本查询 ✅
@@ -37,6 +52,24 @@
 - [x] Lecture 4: Cost Models & Indexes ✅
 - [x] Lecture 5: B+ Tree Indexes ✅
 - [x] Lecture 6: Index Extensions & Costs ✅
+- [x] Lecture 7: Spatial Indexes ✅
+- [x] Lecture 8: Buffer Management ✅
+- [x] Lecture 9: Sort & Hash ✅
+- [x] Lecture 10: Joins ✅
+- [x] Lecture 11: Iterators & Relational Algebra ✅
+
+### Neuroscience 61 神经科学
+- [x] Lecture 1 ✅
+- [x] Lecture 2 ✅
+- [x] Lecture 3 ✅
+- [x] Lecture 4 ✅
+- [x] Lecture 5 ✅
+- [x] Lecture 6 ✅
+- [x] Lecture 7 ✅
+- [x] Lecture 8 ✅
+- [x] Lecture 9 ✅
+- [x] Lecture 10 ✅
+- [x] Lecture 12 ✅
 
 ---
 
@@ -44,24 +77,33 @@
 
 | 指标 | 数值 |
 |------|------|
-| 总学习天数 | 1 |
-| 本周学习 | 7 lectures |
-| 已完成测验 | 2 |
-| 待复习项目 | 7 |
+| CS164 笔记 | 5 lectures |
+| CS186 笔记 | 11 lectures |
+| Neuroscience 61 笔记 | 11 lectures |
+| 已完成测验 | 18 (CS186: 4, Neuro: 10, CS164: 4) |
+| 待复习项目 | 12 |
 
 ---
 
 ## 里程碑 Milestones
 
 ### CS164 编译器
-- [ ] 完成词法分析模块 (Lexical Analysis)
-- [ ] 完成语法解析模块 (Parsing)
+- [x] 完成词法分析模块 (Lexical Analysis) ✅
+- [x] 完成语法解析模块 (Parsing: Top-Down + Bottom-Up) ✅
+- [ ] 完成语义分析模块 (Semantic Analysis)
 - [ ] 完成 WA1: Lexical Analysis
 
 ### CS186 数据库系统
 - [x] 完成 SQL 模块 (Lecture 1-2) ✅
-- [ ] 完成 存储与索引模块 (Lecture 3-7)
+- [x] 完成 存储与索引模块 (Lecture 3-8) ✅
+- [x] 完成 排序、连接与查询处理模块 (Lecture 9-11) ✅
+- [ ] 完成 查询优化模块 (Lecture 12+)
 - [ ] 完成 Project 1: SQL
 - [ ] 完成 Project 2: B+ Trees
 - [ ] 完成全部 26 个 Lectures
 - [ ] 完成全部 6 个 Projects
+
+### Neuroscience 61 神经科学
+- [x] 完成 Lecture 1-10 ✅
+- [x] 完成 Lecture 12 ✅
+- [ ] 完成 Lecture 11, 13+
