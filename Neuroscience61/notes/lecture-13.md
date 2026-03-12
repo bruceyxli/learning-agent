@@ -1,4 +1,4 @@
-# Lecture 13: Vision 2 — From Code to Perception / 视觉2：从编码到感知
+2# Lecture 13: Vision 2 — From Code to Perception / 视觉2：从编码到感知
 
 > 日期: 2026-03-05 | 难度: ⭐⭐⭐ | 状态: 已完成
 

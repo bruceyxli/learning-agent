@@ -371,6 +371,7 @@ Think of the LGN as a security checkpoint at an airport. The information (passen
 **中文解释**：
 **初级视觉皮层（Primary Visual Cortex, V1）**，也称为纹状皮层（striate cortex），位于大脑枕叶（occipital lobe）的后部。这里是视觉处理的皮层起点。
 
+
 V1 的关键组织原则——**视网膜拓扑映射（Retinotopic map）**：
 - V1 中神经元的空间排列与视网膜上的空间位置**有序对应**
 - 视网膜上相邻的点在 V1 中也由相邻的神经元处理
