@@ -9,7 +9,7 @@
 | 课程 | 当前进度 | 下次学习 | 下次复习 |
 |------|---------|---------|---------|
 | CS164 编译器 | Lecture 8/? | Lecture 9+ (TBD) | 2026-03-06 |
-| CS186 数据库系统 | Lecture 11/26 | Lecture 12 | 2026-03-06 |
+| CS186 数据库系统 | Lecture 13/26 | Lecture 14 | 2026-03-14 |
 | Neuroscience 61 神经科学 | Lecture 15/? | Lecture 16 | 2026-03-15 |
 
 ---
@@ -29,6 +29,8 @@
 - [ ] Lecture 9 - Sort & Hash (复习日期: 2026-03-10)
 - [ ] Lecture 10 - Joins (复习日期: 2026-03-10)
 - [ ] Lecture 11 - Iterators & Relational Algebra (复习日期: 2026-03-10)
+- [ ] Lecture 12 - Query Optimization I: Plan Space (复习日期: 2026-03-14)
+- [ ] Lecture 13 - Query Optimization II: Cost & Search (复习日期: 2026-03-14)
 
 ### Neuroscience 61 神经科学
 - [ ] Lecture 10 - (复习日期: 2026-03-06)
@@ -60,6 +62,8 @@
 - [x] Lecture 9: Sort & Hash ✅
 - [x] Lecture 10: Joins ✅
 - [x] Lecture 11: Iterators & Relational Algebra ✅
+- [x] Lecture 12: Query Optimization I — The Plan Space ✅
+- [x] Lecture 13: Query Optimization II — Cost & Search ✅
 
 ### Neuroscience 61 神经科学
 - [x] Lecture 1 ✅
@@ -84,10 +88,15 @@
 | 指标 | 数值 |
 |------|------|
 | CS164 笔记 | 5 lectures |
+<<<<<<< HEAD
 | CS186 笔记 | 11 lectures |
 | Neuroscience 61 笔记 | 14 lectures |
+=======
+| CS186 笔记 | 13 lectures |
+| Neuroscience 61 笔记 | 13 lectures |
+>>>>>>> bdff6c3 (Add notes website with GitHub Pages deployment)
 | 已完成测验 | 18 (CS186: 4, Neuro: 10, CS164: 4) |
-| 待复习项目 | 14 |
+| 待复习项目 | 16 |
 
 ---
 
