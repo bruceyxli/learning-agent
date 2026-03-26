@@ -1,6 +1,6 @@
 # 学习进度 Learning Progress
 
-> 最后更新: 2026-03-12
+> 最后更新: 2026-03-18
 
 ---
 
@@ -8,7 +8,7 @@
 
 | 课程 | 当前进度 | 下次学习 | 下次复习 |
 |------|---------|---------|---------|
-| CS164 编译器 | Lecture 8/? | Lecture 9+ (TBD) | 2026-03-06 |
+| CS164 编译器 | Lecture 11/? | Lecture 12+ (TBD) | 2026-03-25 |
 | CS186 数据库系统 | Lecture 13/26 | Lecture 14 | 2026-03-14 |
 | Neuroscience 61 神经科学 | Lecture 15/? | Lecture 16 | 2026-03-15 |
 
@@ -87,7 +87,7 @@
 
 | 指标 | 数值 |
 |------|------|
-| CS164 笔记 | 5 lectures |
+| CS164 笔记 | 6 lectures |
 <<<<<<< HEAD
 | CS186 笔记 | 11 lectures |
 | Neuroscience 61 笔记 | 14 lectures |

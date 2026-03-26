@@ -91,13 +91,14 @@ function parseLectureFile(filePath) {
 }
 
 function buildKnowledgeGraph(coursesData) {
-  const nodes = new Map(); // id -> node
-  const edgeSet = new Set(); // "source->target" dedup
+  // Only concept headings become nodes (not [[reference]] orphans)
+  const nodes = new Map();
+  const edgeSet = new Set();
   const edges = [];
 
+  // Step 1: Register all concept heading nodes
   for (const course of coursesData) {
     for (const lecture of course.lectures) {
-      // Add concept nodes
       for (const concept of lecture.concepts) {
         const nodeId = concept.name;
         if (!nodes.has(nodeId)) {
@@ -108,6 +109,7 @@ function buildKnowledgeGraph(coursesData) {
             course: course.id,
             courseColor: course.color,
             lectures: [lecture.id],
+            lectureNumber: lecture.number,
           });
         } else {
           const existing = nodes.get(nodeId);
@@ -116,83 +118,55 @@ function buildKnowledgeGraph(coursesData) {
           }
         }
       }
+    }
+  }
 
-      // Add edges from co-occurring [[concept]] links
+  // Build a fuzzy lookup: lowercase keyword -> node id
+  const labelIndex = new Map();
+  for (const [id, node] of nodes) {
+    // Index by English label, Chinese label, and full name
+    const parts = id.split(/\s*\/\s*/);
+    for (const part of parts) {
+      const key = part.trim().toLowerCase();
+      if (key.length >= 2) labelIndex.set(key, id);
+    }
+    if (node.label) labelIndex.set(node.label.toLowerCase(), id);
+  }
+
+  function resolveRef(ref) {
+    // Try exact match first
+    if (nodes.has(ref)) return ref;
+    const lower = ref.toLowerCase();
+    if (labelIndex.has(lower)) return labelIndex.get(lower);
+    // Try substring match against node labels
+    for (const [key, id] of labelIndex) {
+      if (key.includes(lower) || lower.includes(key)) return id;
+    }
+    return null;
+  }
+
+  // Step 2: Create edges from [[concept]] references — only if both ends resolve to heading nodes
+  for (const course of coursesData) {
+    for (const lecture of course.lectures) {
       for (const group of lecture.relations) {
-        // Each group is concepts that appeared on the same 关联知识点 line
-        // Create edges between all pairs
-        for (let i = 0; i < group.length; i++) {
-          for (let j = i + 1; j < group.length; j++) {
-            const a = group[i];
-            const b = group[j];
-            const key = [a, b].sort().join('->');
+        // Resolve all refs to heading node IDs
+        const resolved = group.map(r => resolveRef(r)).filter(Boolean);
+        const unique = [...new Set(resolved)];
+        // Connect co-occurring references on the same line
+        for (let i = 0; i < unique.length; i++) {
+          for (let j = i + 1; j < unique.length; j++) {
+            const key = [unique[i], unique[j]].sort().join('->');
             if (!edgeSet.has(key)) {
               edgeSet.add(key);
-              edges.push({ source: a, target: b });
+              edges.push({ source: unique[i], target: unique[j] });
             }
           }
-        }
-
-        // Also link [[concept]] references to matching concept headings
-        for (const ref of group) {
-          // Find if any concept heading matches this reference
-          for (const concept of lecture.concepts) {
-            if (concept.name.includes(ref) || ref.includes(concept.english) ||
-                (concept.chinese && ref.includes(concept.chinese))) {
-              const key = [ref, concept.name].sort().join('->');
-              if (!edgeSet.has(key) && ref !== concept.name) {
-                edgeSet.add(key);
-                edges.push({ source: ref, target: concept.name });
-              }
-            }
-          }
-        }
-      }
-
-      // Connect consecutive concepts within the same lecture (topic flow)
-      for (let i = 0; i < lecture.concepts.length - 1; i++) {
-        const a = lecture.concepts[i].name;
-        const b = lecture.concepts[i + 1].name;
-        const key = [a, b].sort().join('->');
-        if (!edgeSet.has(key)) {
-          edgeSet.add(key);
-          edges.push({ source: a, target: b, type: 'sequence' });
         }
       }
     }
   }
 
-  // Also add [[concept]] references as nodes if they don't exist
-  for (const edge of edges) {
-    for (const id of [edge.source, edge.target]) {
-      if (!nodes.has(id)) {
-        // Try to find which course this reference belongs to
-        let ownerCourse = null;
-        for (const course of coursesData) {
-          for (const lecture of course.lectures) {
-            for (const group of lecture.relations) {
-              if (group.includes(id)) {
-                ownerCourse = course;
-                break;
-              }
-            }
-            if (ownerCourse) break;
-          }
-          if (ownerCourse) break;
-        }
-        nodes.set(id, {
-          id,
-          label: id,
-          fullLabel: id,
-          course: ownerCourse?.id || 'unknown',
-          courseColor: ownerCourse?.color || '#999',
-          lectures: [],
-        });
-      }
-    }
-  }
-
-  // Filter out edges where both nodes don't exist
+  // Filter edges to only those connecting existing nodes
   const validEdges = edges.filter(e => nodes.has(e.source) && nodes.has(e.target));
 
   return {

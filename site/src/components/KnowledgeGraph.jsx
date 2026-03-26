@@ -1,194 +1,367 @@
 import { useRef, useEffect, useState, useCallback } from 'react';
-import { forceSimulation, forceLink, forceManyBody, forceCenter, forceCollide } from 'd3-force';
+import { forceSimulation, forceLink, forceManyBody, forceCenter, forceCollide, forceX, forceY } from 'd3-force';
 
 export default function KnowledgeGraph({ nodes, links, onNodeClick }) {
-  const svgRef = useRef(null);
-  const [simNodes, setSimNodes] = useState([]);
-  const [simLinks, setSimLinks] = useState([]);
-  const [hoveredNode, setHoveredNode] = useState(null);
-  const [transform, setTransform] = useState({ x: 0, y: 0, k: 1 });
-  const [dragging, setDragging] = useState(null);
-  const [panning, setPanning] = useState(false);
-  const [panStart, setPanStart] = useState(null);
-  const simulationRef = useRef(null);
+  const canvasRef = useRef(null);
   const containerRef = useRef(null);
+  const simRef = useRef(null);
+  const nodesRef = useRef([]);
+  const linksRef = useRef([]);
+  const transformRef = useRef({ x: 0, y: 0, k: 1 });
+  const hoveredRef = useRef(null);
+  const draggingRef = useRef(null);
+  const panRef = useRef(null);
+  const rafRef = useRef(null);
+  const sizeRef = useRef({ w: 800, h: 600 });
+  const [hovered, setHovered] = useState(null);
 
-  // Initialize simulation when nodes/links change
+  // Draw the graph on canvas
+  const draw = useCallback(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    const { w, h } = sizeRef.current;
+    const { x, y, k } = transformRef.current;
+    const dpr = window.devicePixelRatio || 1;
+
+    ctx.clearRect(0, 0, w * dpr, h * dpr);
+    ctx.save();
+    ctx.scale(dpr, dpr);
+    ctx.translate(x, y);
+    ctx.scale(k, k);
+
+    const currentNodes = nodesRef.current;
+    const currentLinks = linksRef.current;
+    const hovId = hoveredRef.current;
+
+    // Find connected nodes for highlight
+    const connectedIds = new Set();
+    if (hovId) {
+      connectedIds.add(hovId);
+      for (const l of currentLinks) {
+        const sid = l.source.id || l.source;
+        const tid = l.target.id || l.target;
+        if (sid === hovId) connectedIds.add(tid);
+        if (tid === hovId) connectedIds.add(sid);
+      }
+    }
+
+    // Draw edges
+    for (const l of currentLinks) {
+      if (!l.source.x || !l.target.x) continue;
+      const sid = l.source.id || l.source;
+      const tid = l.target.id || l.target;
+      const highlighted = hovId && (connectedIds.has(sid) && connectedIds.has(tid));
+      const dimmed = hovId && !highlighted;
+
+      ctx.beginPath();
+      ctx.moveTo(l.source.x, l.source.y);
+      ctx.lineTo(l.target.x, l.target.y);
+      ctx.strokeStyle = highlighted ? 'rgba(100,100,100,0.6)' : dimmed ? 'rgba(200,210,220,0.15)' : 'rgba(180,190,210,0.35)';
+      ctx.lineWidth = highlighted ? 1.5 / k : 0.5 / k;
+      if (l.type === 'sequence') {
+        ctx.setLineDash([4 / k, 3 / k]);
+      } else {
+        ctx.setLineDash([]);
+      }
+      ctx.stroke();
+    }
+    ctx.setLineDash([]);
+
+    // Draw nodes
+    const baseR = 5 / Math.sqrt(k);
+    for (const n of currentNodes) {
+      if (n.x == null || n.y == null) continue;
+      const isHov = n.id === hovId;
+      const dimmed = hovId && !connectedIds.has(n.id);
+      const r = isHov ? baseR * 1.6 : baseR;
+
+      ctx.beginPath();
+      ctx.arc(n.x, n.y, r, 0, Math.PI * 2);
+      ctx.fillStyle = dimmed ? 'rgba(200,200,200,0.3)' : (n.courseColor || '#999');
+      ctx.fill();
+
+      if (isHov) {
+        ctx.strokeStyle = '#fff';
+        ctx.lineWidth = 2 / k;
+        ctx.stroke();
+      }
+
+      // Labels - only show when zoomed in enough or hovered
+      if (k > 0.6 || isHov) {
+        const fontSize = isHov ? 12 / k : Math.min(10 / k, 14);
+        ctx.font = `${isHov ? 'bold ' : ''}${fontSize}px -apple-system, system-ui, sans-serif`;
+        ctx.textAlign = 'center';
+        ctx.fillStyle = dimmed ? 'rgba(150,150,150,0.3)' : 'rgba(30,41,59,0.85)';
+        const label = n.label.length > 20 ? n.label.slice(0, 20) + '...' : n.label;
+        ctx.fillText(label, n.x, n.y - r - 4 / k);
+      }
+    }
+
+    ctx.restore();
+  }, []);
+
+  // Animation loop
+  const scheduleRedraw = useCallback(() => {
+    if (rafRef.current) return;
+    rafRef.current = requestAnimationFrame(() => {
+      rafRef.current = null;
+      draw();
+    });
+  }, [draw]);
+
+  // Resize canvas
+  useEffect(() => {
+    const container = containerRef.current;
+    if (!container) return;
+
+    const resize = () => {
+      const rect = container.getBoundingClientRect();
+      const w = rect.width;
+      const h = rect.height;
+      const dpr = window.devicePixelRatio || 1;
+      sizeRef.current = { w, h };
+      const canvas = canvasRef.current;
+      if (canvas) {
+        canvas.width = w * dpr;
+        canvas.height = h * dpr;
+        canvas.style.width = w + 'px';
+        canvas.style.height = h + 'px';
+      }
+      scheduleRedraw();
+    };
+
+    const ro = new ResizeObserver(resize);
+    ro.observe(container);
+    resize();
+    return () => ro.disconnect();
+  }, [scheduleRedraw]);
+
+  // Initialize simulation
   useEffect(() => {
     if (!nodes.length) {
-      setSimNodes([]);
-      setSimLinks([]);
+      nodesRef.current = [];
+      linksRef.current = [];
+      scheduleRedraw();
       return;
     }
 
-    // Deep clone to avoid mutating props
     const nodesCopy = nodes.map(n => ({ ...n }));
     const linksCopy = links.map(l => ({ ...l }));
+    nodesRef.current = nodesCopy;
+    linksRef.current = linksCopy;
 
-    const width = 800;
-    const height = 600;
+    if (simRef.current) simRef.current.stop();
 
-    // Stop previous simulation
-    if (simulationRef.current) simulationRef.current.stop();
+    // Scale forces based on node count
+    const n = nodesCopy.length;
+    const charge = Math.max(-300, -50000 / n);
 
     const sim = forceSimulation(nodesCopy)
-      .force('charge', forceManyBody().strength(-120))
-      .force('center', forceCenter(width / 2, height / 2))
-      .force('link', forceLink(linksCopy).id(d => d.id).distance(100))
-      .force('collide', forceCollide().radius(35))
-      .alpha(1)
+      .force('charge', forceManyBody().strength(charge))
+      .force('center', forceCenter(0, 0))
+      .force('x', forceX(0).strength(0.03))
+      .force('y', forceY(0).strength(0.03))
+      .force('link', forceLink(linksCopy).id(d => d.id).distance(120).strength(0.2))
+      .force('collide', forceCollide().radius(25))
+      .alphaDecay(0.02)
       .on('tick', () => {
-        setSimNodes([...nodesCopy]);
-        setSimLinks([...linksCopy]);
+        scheduleRedraw();
+      })
+      .on('end', () => {
+        // Auto-fit when simulation settles
+        autoFit();
       });
 
-    simulationRef.current = sim;
+    simRef.current = sim;
+
+    // Auto-fit after a short delay (don't wait for full convergence)
+    setTimeout(() => autoFit(), 1500);
 
     return () => sim.stop();
-  }, [nodes, links]);
+  }, [nodes, links, scheduleRedraw]);
 
-  // Handle zoom
+  // Auto-fit all nodes into view
+  const autoFit = useCallback(() => {
+    const currentNodes = nodesRef.current;
+    if (!currentNodes.length) return;
+    const { w, h } = sizeRef.current;
+
+    let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+    for (const n of currentNodes) {
+      if (n.x == null) continue;
+      if (n.x < minX) minX = n.x;
+      if (n.x > maxX) maxX = n.x;
+      if (n.y < minY) minY = n.y;
+      if (n.y > maxY) maxY = n.y;
+    }
+
+    const graphW = maxX - minX || 1;
+    const graphH = maxY - minY || 1;
+    const padding = 60;
+    const scaleX = (w - padding * 2) / graphW;
+    const scaleY = (h - padding * 2) / graphH;
+    const k = Math.min(scaleX, scaleY, 2);
+    const cx = (minX + maxX) / 2;
+    const cy = (minY + maxY) / 2;
+
+    transformRef.current = {
+      x: w / 2 - cx * k,
+      y: h / 2 - cy * k,
+      k,
+    };
+    scheduleRedraw();
+  }, [scheduleRedraw]);
+
+  // Find node at canvas position
+  const getNodeAt = useCallback((clientX, clientY) => {
+    const canvas = canvasRef.current;
+    if (!canvas) return null;
+    const rect = canvas.getBoundingClientRect();
+    const { x, y, k } = transformRef.current;
+    const gx = (clientX - rect.left - x) / k;
+    const gy = (clientY - rect.top - y) / k;
+    const hitR = 12 / k;
+
+    let closest = null;
+    let closestDist = hitR * hitR;
+    for (const n of nodesRef.current) {
+      if (n.x == null) continue;
+      const dx = n.x - gx;
+      const dy = n.y - gy;
+      const d2 = dx * dx + dy * dy;
+      if (d2 < closestDist) {
+        closestDist = d2;
+        closest = n;
+      }
+    }
+    return closest;
+  }, []);
+
+  // Mouse handlers
+  const handleMouseDown = useCallback((e) => {
+    const node = getNodeAt(e.clientX, e.clientY);
+    if (node) {
+      draggingRef.current = node;
+      node.fx = node.x;
+      node.fy = node.y;
+      if (simRef.current) simRef.current.alpha(0.3).restart();
+    } else {
+      panRef.current = {
+        startX: e.clientX,
+        startY: e.clientY,
+        origX: transformRef.current.x,
+        origY: transformRef.current.y,
+      };
+    }
+  }, [getNodeAt]);
+
+  const handleMouseMove = useCallback((e) => {
+    if (draggingRef.current) {
+      const canvas = canvasRef.current;
+      const rect = canvas.getBoundingClientRect();
+      const { x, y, k } = transformRef.current;
+      draggingRef.current.fx = (e.clientX - rect.left - x) / k;
+      draggingRef.current.fy = (e.clientY - rect.top - y) / k;
+      if (simRef.current) simRef.current.alpha(0.3).restart();
+      return;
+    }
+
+    if (panRef.current) {
+      const p = panRef.current;
+      transformRef.current = {
+        ...transformRef.current,
+        x: p.origX + (e.clientX - p.startX),
+        y: p.origY + (e.clientY - p.startY),
+      };
+      scheduleRedraw();
+      return;
+    }
+
+    // Hover detection
+    const node = getNodeAt(e.clientX, e.clientY);
+    const newId = node ? node.id : null;
+    if (newId !== hoveredRef.current) {
+      hoveredRef.current = newId;
+      setHovered(node);
+      scheduleRedraw();
+      const canvas = canvasRef.current;
+      if (canvas) canvas.style.cursor = node ? 'pointer' : 'grab';
+    }
+  }, [getNodeAt, scheduleRedraw]);
+
+  const handleMouseUp = useCallback(() => {
+    if (draggingRef.current) {
+      draggingRef.current.fx = null;
+      draggingRef.current.fy = null;
+      draggingRef.current = null;
+    }
+    panRef.current = null;
+  }, []);
+
   const handleWheel = useCallback((e) => {
     e.preventDefault();
     const scaleFactor = e.deltaY > 0 ? 0.9 : 1.1;
-    setTransform(t => {
-      const newK = Math.max(0.1, Math.min(5, t.k * scaleFactor));
-      // Zoom towards cursor
-      const rect = svgRef.current.getBoundingClientRect();
-      const mx = e.clientX - rect.left;
-      const my = e.clientY - rect.top;
-      return {
-        k: newK,
-        x: mx - (mx - t.x) * (newK / t.k),
-        y: my - (my - t.y) * (newK / t.k),
-      };
-    });
-  }, []);
+    const t = transformRef.current;
+    const newK = Math.max(0.05, Math.min(8, t.k * scaleFactor));
+    const rect = canvasRef.current.getBoundingClientRect();
+    const mx = e.clientX - rect.left;
+    const my = e.clientY - rect.top;
+    transformRef.current = {
+      k: newK,
+      x: mx - (mx - t.x) * (newK / t.k),
+      y: my - (my - t.y) * (newK / t.k),
+    };
+    scheduleRedraw();
+  }, [scheduleRedraw]);
 
-  // Pan handlers
-  const handleMouseDown = useCallback((e) => {
-    if (e.target === svgRef.current || e.target.tagName === 'line') {
-      setPanning(true);
-      setPanStart({ x: e.clientX - transform.x, y: e.clientY - transform.y });
-    }
-  }, [transform]);
+  const handleDblClick = useCallback(() => {
+    autoFit();
+  }, [autoFit]);
 
-  const handleMouseMove = useCallback((e) => {
-    if (panning && panStart) {
-      setTransform(t => ({ ...t, x: e.clientX - panStart.x, y: e.clientY - panStart.y }));
-    }
-    if (dragging && simulationRef.current) {
-      const rect = svgRef.current.getBoundingClientRect();
-      const x = (e.clientX - rect.left - transform.x) / transform.k;
-      const y = (e.clientY - rect.top - transform.y) / transform.k;
-      dragging.fx = x;
-      dragging.fy = y;
-      simulationRef.current.alpha(0.3).restart();
-    }
-  }, [panning, panStart, dragging, transform]);
-
-  const handleMouseUp = useCallback(() => {
-    setPanning(false);
-    setPanStart(null);
-    if (dragging) {
-      dragging.fx = null;
-      dragging.fy = null;
-      setDragging(null);
-    }
-  }, [dragging]);
-
-  // Attach wheel listener with passive: false
+  // Attach wheel listener
   useEffect(() => {
-    const svg = svgRef.current;
-    if (!svg) return;
-    svg.addEventListener('wheel', handleWheel, { passive: false });
-    return () => svg.removeEventListener('wheel', handleWheel);
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    canvas.addEventListener('wheel', handleWheel, { passive: false });
+    return () => canvas.removeEventListener('wheel', handleWheel);
   }, [handleWheel]);
+
+  // Click to navigate
+  const handleClick = useCallback((e) => {
+    // Only fire click if we didn't drag
+    if (panRef.current) return;
+    const node = getNodeAt(e.clientX, e.clientY);
+    if (node && onNodeClick) onNodeClick(node);
+  }, [getNodeAt, onNodeClick]);
 
   return (
     <div className="knowledge-graph" ref={containerRef}>
-      <svg
-        ref={svgRef}
-        width="100%"
-        height="100%"
+      <canvas
+        ref={canvasRef}
         onMouseDown={handleMouseDown}
         onMouseMove={handleMouseMove}
         onMouseUp={handleMouseUp}
         onMouseLeave={handleMouseUp}
-        style={{ cursor: panning ? 'grabbing' : 'grab' }}
-      >
-        <g transform={`translate(${transform.x},${transform.y}) scale(${transform.k})`}>
-          {/* Edges */}
-          {simLinks.map((link, i) => (
-            <line
-              key={i}
-              x1={link.source.x}
-              y1={link.source.y}
-              x2={link.target.x}
-              y2={link.target.y}
-              className={`graph-edge ${link.type === 'sequence' ? 'edge-sequence' : ''}`}
-            />
-          ))}
-          {/* Nodes */}
-          {simNodes.map(node => {
-            const isHovered = hoveredNode === node.id;
-            const isConnected = hoveredNode && simLinks.some(
-              l => (l.source.id === hoveredNode && l.target.id === node.id) ||
-                   (l.target.id === hoveredNode && l.source.id === node.id)
-            );
-            const dimmed = hoveredNode && !isHovered && !isConnected;
-
-            return (
-              <g
-                key={node.id}
-                className={`graph-node ${dimmed ? 'dimmed' : ''}`}
-                transform={`translate(${node.x},${node.y})`}
-                onMouseEnter={() => setHoveredNode(node.id)}
-                onMouseLeave={() => setHoveredNode(null)}
-                onMouseDown={(e) => {
-                  e.stopPropagation();
-                  setDragging(node);
-                }}
-                onClick={() => onNodeClick && onNodeClick(node)}
-                style={{ cursor: 'pointer' }}
-              >
-                <circle
-                  r={isHovered ? 10 : 7}
-                  fill={node.courseColor || '#999'}
-                  stroke={isHovered ? '#fff' : 'none'}
-                  strokeWidth={2}
-                />
-                <text
-                  dy={-12}
-                  textAnchor="middle"
-                  className="node-label"
-                  fontSize={isHovered ? 12 : 10}
-                  fontWeight={isHovered ? 700 : 400}
-                >
-                  {node.label.length > 25 ? node.label.slice(0, 25) + '...' : node.label}
-                </text>
-              </g>
-            );
-          })}
-        </g>
-      </svg>
-
+        onDoubleClick={handleDblClick}
+        onClick={handleClick}
+        style={{ cursor: 'grab', display: 'block' }}
+      />
       {/* Tooltip */}
-      {hoveredNode && (() => {
-        const node = simNodes.find(n => n.id === hoveredNode);
-        if (!node) return null;
-        return (
-          <div className="graph-tooltip">
-            <strong>{node.fullLabel || node.label}</strong>
-            <div className="tooltip-course">{node.course}</div>
-            {node.lectures && node.lectures.length > 0 && (
-              <div className="tooltip-lectures">
-                Lectures: {node.lectures.map(l => l.replace('lecture-', 'L')).join(', ')}
-              </div>
-            )}
+      {hovered && (
+        <div className="graph-tooltip">
+          <strong>{hovered.fullLabel || hovered.label}</strong>
+          <div className="tooltip-course" style={{ color: hovered.courseColor }}>
+            {hovered.course}
           </div>
-        );
-      })()}
+          {hovered.lectures && hovered.lectures.length > 0 && (
+            <div className="tooltip-lectures">
+              Lectures: {hovered.lectures.map(l => l.replace('lecture-', 'L')).join(', ')}
+            </div>
+          )}
+          <div className="tooltip-hint">Click to open · Double-click to reset view</div>
+        </div>
+      )}
     </div>
   );
 }

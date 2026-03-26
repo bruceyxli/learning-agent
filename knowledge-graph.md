@@ -4,6 +4,60 @@
 
 ---
 
+## CS164 编译器 Compilers
+
+### 核心概念层级
+
+```
+编译器 Compiler Pipeline
+│
+├── 前端 Front End
+│   ├── 词法分析 Lexical Analysis (Lecture 2-3)
+│   │   ├── 正则表达式 Regular Expressions
+│   │   ├── DFA / NFA
+│   │   └── Token 识别
+│   │
+│   ├── 语法分析 Parsing (Lecture 4-8)
+│   │   ├── 上下文无关文法 Context-Free Grammars
+│   │   ├── 自顶向下解析 Top-Down / LL Parsing
+│   │   │   ├── Recursive Descent
+│   │   │   └── FIRST / FOLLOW Sets
+│   │   └── 自底向上解析 Bottom-Up / LR Parsing
+│   │       ├── Shift-Reduce
+│   │       ├── LR(0), SLR, LALR
+│   │       └── 解析表 Parse Table
+│   │
+│   └── 语义分析 Semantic Analysis (Lecture 9-11)
+│       ├── 作用域 Scope
+│       │   ├── 静态作用域 Static Scoping
+│       │   ├── 符号表 Symbol Table
+│       │   └── 最近嵌套规则 Most-Closely Nested Rule
+│       │
+│       └── 类型检查 Type Checking
+│           ├── 推理规则 Inference Rules
+│           ├── 类型环境 Type Environment (O)
+│           ├── 子类型 Subtyping (≤)
+│           ├── 最小上界 LUB
+│           ├── 方法/属性环境 Method/Attribute Environment (M)
+│           └── 健全性 Soundness
+│
+├── 中间表示 Intermediate Representation
+│   └── AST (Abstract Syntax Tree)
+│
+└── 后端 Back End (TBD)
+    ├── 代码生成 Code Generation
+    └── 优化 Optimization
+```
+
+### 形式化工具对应关系
+| 编译阶段 | 形式化工具 |
+|----------|-----------|
+| 词法分析 Lexer | 正则表达式 Regular Expressions |
+| 语法分析 Parser | 上下文无关文法 CFG |
+| 类型检查 Type Checker | 推理规则 Rules of Inference |
+
+---
+
 ## CS186 数据库系统
 
 ### 核心概念层级
