@@ -1,6 +1,6 @@
 # 学习进度 Learning Progress
 
-> 最后更新: 2026-03-18
+> 最后更新: 2026-03-31
 
 ---
 
@@ -10,7 +10,7 @@
 |------|---------|---------|---------|
 | CS164 编译器 | Lecture 11/? | Lecture 12+ (TBD) | 2026-03-25 |
 | CS186 数据库系统 | Lecture 13/26 | Lecture 14 | 2026-03-14 |
-| Neuroscience 61 神经科学 | Lecture 15/? | Lecture 16 | 2026-03-15 |
+| Neuroscience 61 神经科学 | Lecture 17/? | Lecture 18 | 2026-04-03 |
 
 ---
 
@@ -38,6 +38,8 @@
 - [ ] Lecture 13 - Vision 2 (复习日期: 2026-03-13)
 - [ ] Lecture 14 - Olfaction & Pheromones (复习日期: 2026-03-13)
 - [ ] Lecture 15 - Taste (复习日期: 2026-03-15)
+- [ ] Lecture 16 - Hearing & Audition (复习日期: 2026-04-03)
+- [ ] Lecture 17 - Somatosensation (复习日期: 2026-04-03)
 
 ---
 
@@ -80,6 +82,8 @@
 - [x] Lecture 13: Vision 2 ✅
 - [x] Lecture 14: Olfaction & Pheromones ✅
 - [x] Lecture 15: Taste ✅
+- [x] Lecture 16: Hearing & Audition ✅
+- [x] Lecture 17: Somatosensation ✅
 
 ---
 
@@ -88,13 +92,8 @@
 | 指标 | 数值 |
 |------|------|
 | CS164 笔记 | 6 lectures |
-<<<<<<< HEAD
-| CS186 笔记 | 11 lectures |
-| Neuroscience 61 笔记 | 14 lectures |
-=======
 | CS186 笔记 | 13 lectures |
-| Neuroscience 61 笔记 | 13 lectures |
->>>>>>> bdff6c3 (Add notes website with GitHub Pages deployment)
+| Neuroscience 61 笔记 | 16 lectures |
 | 已完成测验 | 18 (CS186: 4, Neuro: 10, CS164: 4) |
 | 待复习项目 | 16 |
 
@@ -121,5 +120,5 @@
 ### Neuroscience 61 神经科学
 - [x] 完成 Lecture 1-10 ✅
 - [x] 完成 Lecture 12 ✅
-- [x] 完成 Lecture 13-15 ✅
-- [ ] 完成 Lecture 11, 16+
+- [x] 完成 Lecture 13-17 ✅
+- [ ] 完成 Lecture 11, 18+
