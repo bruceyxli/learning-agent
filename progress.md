@@ -10,7 +10,7 @@
 |------|---------|---------|---------|
 | CS164 编译器 | Lecture 11/? | Lecture 12+ (TBD) | 2026-03-25 |
 | CS186 数据库系统 | Lecture 13/26 | Lecture 14 | 2026-03-14 |
-| Neuroscience 61 神经科学 | Lecture 17/? | Lecture 18 | 2026-04-03 |
+| Neuroscience 61 神经科学 | Lecture 18/? | Lecture 19 | 2026-04-03 |
 
 ---
 
@@ -40,6 +40,7 @@
 - [ ] Lecture 15 - Taste (复习日期: 2026-03-15)
 - [ ] Lecture 16 - Hearing & Audition (复习日期: 2026-04-03)
 - [ ] Lecture 17 - Somatosensation (复习日期: 2026-04-03)
+- [ ] Lecture 18 - Probing the Brain (复习日期: 2026-04-03)
 
 ---
 
@@ -84,6 +85,7 @@
 - [x] Lecture 15: Taste ✅
 - [x] Lecture 16: Hearing & Audition ✅
 - [x] Lecture 17: Somatosensation ✅
+- [x] Lecture 18: Probing the Brain ✅
 
 ---
 
@@ -93,7 +95,7 @@
 |------|------|
 | CS164 笔记 | 6 lectures |
 | CS186 笔记 | 13 lectures |
-| Neuroscience 61 笔记 | 16 lectures |
+| Neuroscience 61 笔记 | 17 lectures |
 | 已完成测验 | 18 (CS186: 4, Neuro: 10, CS164: 4) |
 | 待复习项目 | 16 |
 
@@ -120,5 +122,5 @@
 ### Neuroscience 61 神经科学
 - [x] 完成 Lecture 1-10 ✅
 - [x] 完成 Lecture 12 ✅
-- [x] 完成 Lecture 13-17 ✅
-- [ ] 完成 Lecture 11, 18+
+- [x] 完成 Lecture 13-18 ✅
+- [ ] 完成 Lecture 11, 19+
