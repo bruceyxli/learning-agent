@@ -1,0 +1,567 @@
+<!DOCTYPE html><html><head>
+      <title>cs164-midterm2-cheatsheet</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:///c:\Users\admin\.vscode\extensions\shd101wyy.markdown-preview-enhanced-0.8.22\crossnote\dependencies\katex\katex.min.css">
+      
+      
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+.markdown-preview.markdown-preview {
+  /* 正文字体放大 */
+  font-size: 18px;
+  line-height: 1.7;
+  /* 所有图片缩小到 60% 宽度 */
+  /* blockquote 内的 slide 图片更小 */
+  /* 标题更突出 */
+}
+.markdown-preview.markdown-preview img {
+  max-width: 60%;
+  height: auto;
+}
+.markdown-preview.markdown-preview blockquote img {
+  max-width: 50%;
+  height: auto;
+}
+.markdown-preview.markdown-preview h1 {
+  font-size: 2em;
+}
+.markdown-preview.markdown-preview h2 {
+  font-size: 1.6em;
+}
+.markdown-preview.markdown-preview h3 {
+  font-size: 1.3em;
+}
+
+      </style>
+      <script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script>
+    </head>
+    <body for="html-export">
+      <div class="crossnote markdown-preview  ">
+      
+<h1 id="cs164-midterm-2-cheatsheet-lectures-914">CS164 Midterm 2 Cheatsheet (Lectures 9–14) </h1>
+<hr>
+<h2 id="1-semantic-analysis-overview">1. Semantic Analysis Overview </h2>
+<p><strong>Last front-end phase</strong> — catches errors that parsing cannot:</p>
+<ul>
+<li>Undeclared variables, type mismatches, invalid inheritance</li>
+<li>Formal tool: <strong>inference rules</strong> (like regex→lexer, CFG→parser)</li>
+</ul>
+<p>ChocoPy checks: all identifiers declared, types correct, inheritance valid, no duplicate class/attribute defs, reserved identifiers not misused.</p>
+<hr>
+<h2 id="2-scope-static-scoping">2. Scope (Static Scoping) </h2>
+<p><strong>Static scope</strong>: determined by program text, not runtime behavior.</p>
+<p><strong>Most-closely nested rule</strong>: use the declaration in the innermost enclosing scope.</p>
+<p><strong>ChocoPy scoping rules</strong>:</p>
+<ul>
+<li>Class names = globally visible (can use before definition, but superclass must be defined before subclass)</li>
+<li>Attributes &amp; methods have <strong>separate namespace</strong> from variables/functions</li>
+<li><code>nonlocal x</code>: x must exist in an enclosing non-global scope</li>
+<li><code>global x</code>: x must exist in the global scope</li>
+<li>Assignment to a variable requires <code>global</code>/<code>nonlocal</code> or local declaration</li>
+<li>No <code>return</code> outside a function/method</li>
+<li>Cannot override attributes from superclass</li>
+<li>First param of method in class C must have type C</li>
+<li>Overriding methods: same signature (except first param type)</li>
+<li><strong>Multi-pass</strong> needed (class names can be forward-referenced)</li>
+</ul>
+<hr>
+<h2 id="3-types--type-systems">3. Types &amp; Type Systems </h2>
+<p><strong>Type</strong> = set of values + set of operations</p>
+<table>
+<thead>
+<tr>
+<th>Strategy</th>
+<th>When checked</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Static</td>
+<td>Compile time</td>
+<td>C, Java, ChocoPy</td>
+</tr>
+<tr>
+<td>Dynamic</td>
+<td>Runtime</td>
+<td>Python, Scheme</td>
+</tr>
+<tr>
+<td>Untyped</td>
+<td>Never</td>
+<td>Machine code</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="4-inference-rules">4. Inference Rules </h2>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>⊢ Hypothesis₁   ...   ⊢ Hypothesisₙ
+─────────────────────────────────────     [RuleName]
+           ⊢ Conclusion
+</code></pre><ul>
+<li><code>O ⊢ e : T</code> = "under environment O, expression e has type T"</li>
+<li><code>O ⊢ s</code> = "under environment O, statement s typechecks"</li>
+<li><strong>Soundness</strong>: if <code>⊢ e : T</code> then e evaluates to a value of type T</li>
+</ul>
+<hr>
+<h2 id="5-type-environment-o">5. Type Environment O </h2>
+<p><code>O</code> = mapping from identifiers → types. <code>O(x) = T</code> means x has type T in current scope.</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>[var-read]    O(id) = T             [int]    i is integer literal
+              ─────────────                  ─────────────────
+              O ⊢ id : T                     O ⊢ i : int
+</code></pre><p>Function type in O: <code>O(f) = {$ret:T₀, x₁:T₁, ..., xₙ:Tₙ, v₁:T'₁, ..., vₘ:T'ₘ}</code></p>
+<ul>
+<li><code>$ret</code> = return type, <code>xᵢ</code> = params, <code>vⱼ</code> = locals/nested funcs</li>
+</ul>
+<p><strong>O[T/x]</strong> = extend O so x maps to T, everything else unchanged.</p>
+<p>Full judgment: <strong>O, M, C, R ⊢ e : T</strong></p>
+<ul>
+<li>O = variable/function env, M = method/attribute env, C = current class, R = return type</li>
+</ul>
+<hr>
+<h2 id="6-key-type-rules-quick-reference">6. Key Type Rules (Quick Reference) </h2>
+<h3 id="literals--expressions">Literals &amp; Expressions </h3>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Expression</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>[int]</td>
+<td>integer literal</td>
+<td>int</td>
+</tr>
+<tr>
+<td>[bool]</td>
+<td>True / False</td>
+<td>bool</td>
+</tr>
+<tr>
+<td>[str]</td>
+<td>string literal</td>
+<td>str</td>
+</tr>
+<tr>
+<td>[none]</td>
+<td>None</td>
+<td>object</td>
+</tr>
+<tr>
+<td>[add]</td>
+<td>int + int</td>
+<td>int</td>
+</tr>
+<tr>
+<td>[negate]</td>
+<td>-int</td>
+<td>int</td>
+</tr>
+<tr>
+<td>[less]</td>
+<td>int &lt; int</td>
+<td>bool</td>
+</tr>
+<tr>
+<td>[and/or]</td>
+<td>bool ∧ bool</td>
+<td>bool</td>
+</tr>
+<tr>
+<td>[not]</td>
+<td>not bool</td>
+<td>bool</td>
+</tr>
+<tr>
+<td>[str-concat]</td>
+<td>str + str</td>
+<td>str</td>
+</tr>
+<tr>
+<td>[str-select]</td>
+<td>str[int]</td>
+<td>str</td>
+</tr>
+<tr>
+<td>[str-compare]</td>
+<td>str == str</td>
+<td>bool</td>
+</tr>
+<tr>
+<td>[new]</td>
+<td>T() where T is class</td>
+<td>T</td>
+</tr>
+</tbody>
+</table>
+<h3 id="assignment">Assignment </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>[var-assign]    O(id) = T    O ⊢ e : T₁    T₁ ≤ T
+                ──────────────────────────────────────
+                         O ⊢ id = e : T₁
+</code></pre><h3 id="lists">Lists </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>[list-literal]    O ⊢ eᵢ : Tᵢ    T = T₁ ⊔ T₂ ⊔ ... ⊔ Tₙ
+                  ──────────────────────────────────────────
+                        O ⊢ [e₁,...,eₙ] : [T]
+
+[list-concat]     O ⊢ e₁ : [T₁]    O ⊢ e₂ : [T₂]    T = T₁ ⊔ T₂
+                  ──────────────────────────────────────────────────
+                              O ⊢ e₁ + e₂ : [T]
+</code></pre><h3 id="function-call">Function Call </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>[invoke]    O ⊢ eᵢ : T''ᵢ    O(f) = {$ret:T₀, x₁:T₁,...,xₙ:Tₙ,...}    ∀i: T''ᵢ ≤ Tᵢ
+            ────────────────────────────────────────────────────────────────────
+                                   O ⊢ f(e₁,...,eₙ) : T₀
+</code></pre><h3 id="method-dispatch">Method Dispatch </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>[dispatch]    O,M ⊢ e₁ : T₁    M(T₁, f) = {$ret:T₀, self:T,...}
+              O,M ⊢ eᵢ : T''ᵢ    T₁ ≤ T    ∀i≥2: T''ᵢ ≤ Tᵢ
+              ──────────────────────────────────────────────────
+                         O,M ⊢ e₁.f(e₂,...,eₙ) : T₀
+</code></pre><h3 id="none---special-rules">None &amp; [] Special Rules </h3>
+<ul>
+<li><code>None</code> can be assigned to / passed as non-primitive types (not int, str, bool)</li>
+<li><code>[]</code> can be assigned to / passed as any list type</li>
+<li><code>return None</code> requires R is not int/str/bool</li>
+</ul>
+<hr>
+<h2 id="7-subtyping">7. Subtyping </h2>
+<p><code>X ≤ Y</code> means X can be used where Y is expected (X is subclass of Y).</p>
+<ul>
+<li><strong>Reflexive</strong>: X ≤ X</li>
+<li><strong>Transitive</strong>: X ≤ Y ∧ Y ≤ Z → X ≤ Z</li>
+<li><strong>Inheritance</strong>: class B(A) → B ≤ A</li>
+<li>Everything ≤ <code>object</code></li>
+</ul>
+<p><strong>Soundness theorem</strong>: ∀E. dynamic_type(E) ≤ static_type(E)</p>
+<h3 id="lub-least-upper-bound">LUB (Least Upper Bound) </h3>
+<p><code>lub(X, Y)</code> = least common ancestor in inheritance tree.</p>
+<p>Used for: list literals <code>[B(), C()] : [lub(B,C)]</code>, list concat, if-else expressions.</p>
+<hr>
+<h2 id="8-stack-machines">8. Stack Machines </h2>
+<p>Simple evaluation model: no variables/registers, just a <strong>stack</strong> for intermediate results.</p>
+<p><strong>With accumulator</strong>: result always in <code>acc</code> (register <code>a0</code>), reduces memory ops.</p>
+<p><strong>Key invariant</strong>: after evaluating any expression, the stack is restored to its state before evaluation.</p>
+<hr>
+<h2 id="9-risc-v-assembly">9. RISC-V Assembly </h2>
+<h3 id="registers">Registers </h3>
+<table>
+<thead>
+<tr>
+<th>Register</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>a0</code></td>
+<td>Accumulator (expression result)</td>
+</tr>
+<tr>
+<td><code>sp</code></td>
+<td>Stack pointer (grows downward)</td>
+</tr>
+<tr>
+<td><code>fp</code></td>
+<td>Frame pointer (stable within function)</td>
+</tr>
+<tr>
+<td><code>ra</code></td>
+<td>Return address</td>
+</tr>
+<tr>
+<td><code>t1</code></td>
+<td>Temporary</td>
+</tr>
+</tbody>
+</table>
+<h3 id="instructions">Instructions </h3>
+<table>
+<thead>
+<tr>
+<th>Instruction</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>li reg, imm</code></td>
+<td>reg ← imm</td>
+</tr>
+<tr>
+<td><code>mv r1, r2</code></td>
+<td>r1 ← r2</td>
+</tr>
+<tr>
+<td><code>lw r1, off(r2)</code></td>
+<td>r1 ← Mem[r2+off]</td>
+</tr>
+<tr>
+<td><code>sw r1, off(r2)</code></td>
+<td>Mem[r2+off] ← r1</td>
+</tr>
+<tr>
+<td><code>add r1, r2, r3</code></td>
+<td>r1 ← r2 + r3</td>
+</tr>
+<tr>
+<td><code>sub r1, r2, r3</code></td>
+<td>r1 ← r2 - r3</td>
+</tr>
+<tr>
+<td><code>addi r1, r2, imm</code></td>
+<td>r1 ← r2 + imm</td>
+</tr>
+<tr>
+<td><code>beq r1, r2, label</code></td>
+<td>if r1=r2 jump</td>
+</tr>
+<tr>
+<td><code>j label</code></td>
+<td>unconditional jump</td>
+</tr>
+<tr>
+<td><code>jal label</code></td>
+<td>jump, save return addr in ra</td>
+</tr>
+<tr>
+<td><code>jr reg</code></td>
+<td>jump to address in reg</td>
+</tr>
+</tbody>
+</table>
+<h3 id="macros">Macros </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>push t  =  sw t, 0(sp);  addi sp, sp, -4
+pop     =  addi sp, sp, 4
+t ← top =  lw t, 4(sp)
+</code></pre><hr>
+<h2 id="10-code-generation-cgen">10. Code Generation (cgen) </h2>
+<p><code>cgen(e)</code> generates RISC-V code for expression e. <strong>Result in a0, stack preserved.</strong></p>
+<h3 id="constants">Constants </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>cgen(i) = li a0, i
+</code></pre><h3 id="addition--subtraction">Addition / Subtraction </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>cgen(e₁ + e₂) =           cgen(e₁ - e₂) =
+  cgen(e₁)                  cgen(e₁)
+  push a0                   push a0
+  cgen(e₂)                  cgen(e₂)
+  t1 ← top                  t1 ← top
+  add a0, t1, a0            sub a0, t1, a0
+  pop                       pop
+</code></pre><p><strong>Why not store e₁ in t1 directly?</strong> Fails for nested expressions — cgen(e₂) would overwrite t1.</p>
+<h3 id="conditional">Conditional </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>cgen(if e₁ = e₂ then e₃ else e₄) =
+  cgen(e₁)
+  push a0
+  cgen(e₂)
+  t1 ← top
+  pop
+  beq a0, t1, true_branch
+false_branch:
+  cgen(e₄)
+  j end_if
+true_branch:
+  cgen(e₃)
+end_if:
+</code></pre><p>Each if needs <strong>unique labels</strong>.</p>
+<hr>
+<h2 id="11-activation-record-ar--functions">11. Activation Record (AR) &amp; Functions </h2>
+<h3 id="ar-layout-for-fx1--xn">AR Layout (for <code>f(x₁, ..., xₙ)</code>) </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>High addr  ┌──────────┐
+           │  old FP  │
+           ├──────────┤
+           │   xₙ     │  fp + 4*n
+           ├──────────┤
+           │   ...    │
+           ├──────────┤
+           │   x₁     │  fp + 4
+           ├──────────┤
+           │   RA     │  ← fp points here
+           ├──────────┤
+Low addr   │  temps   │  ← sp (grows down)
+           └──────────┘
+</code></pre><p>AR size = <em><em>4</em>(n+2)</em>* bytes (n params + RA + old FP).</p>
+<h3 id="function-call-1">Function Call </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>cgen(f(e₁,...,eₙ)) =
+  push fp                # save caller's frame pointer
+  cgen(eₙ); push a0     # push args in REVERSE order
+  ...
+  cgen(e₁); push a0
+  jal f_entry            # jump (ra ← return addr)
+</code></pre><h3 id="function-definition">Function Definition </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>cgen(def f(x₁,...,xₙ) = e) =
+f_entry:
+  mv fp, sp              # set frame pointer
+  push ra                # save return address
+  cgen(e)                # generate body code
+  ra ← top               # restore ra
+  addi sp, sp, z         # deallocate AR (z = 4*n + 8)
+  lw fp, 0(sp)           # restore old fp
+  jr ra                  # return
+</code></pre><h3 id="variable-access">Variable Access </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>cgen(xᵢ) = lw a0, (4*i)(fp)     # i-th parameter at fp + 4*i
+</code></pre><p>Use <code>fp</code> (stable) not <code>sp</code> (moves with push/pop).</p>
+<hr>
+<h2 id="12-temporaries-in-the-ar-revised-cgen">12. Temporaries in the AR (Revised cgen) </h2>
+<p><strong>Problem</strong>: push/pop for every intermediate value is slow.
+<strong>Solution</strong>: pre-allocate temp slots in AR using <code>NT(e)</code>.</p>
+<h3 id="nt-equations">NT Equations </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>NT(int) = 0                NT(id) = 0
+NT(e₁ + e₂) = max(NT(e₁), 1 + NT(e₂))
+NT(e₁ - e₂) = max(NT(e₁), 1 + NT(e₂))
+NT(if e₁=e₂ then e₃ else e₄) = max(NT(e₁), 1+NT(e₂), NT(e₃), NT(e₄))
+NT(f(e₁,...,eₙ)) = max(NT(e₁)+n-1, ..., NT(eₙ))
+</code></pre><h3 id="revised-cgen-with-nt-parameter">Revised cgen (with nt parameter) </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>cgen(e₁ + e₂, nt) =
+  cgen(e₁, nt)
+  sw a0, -nt(fp)          # store in temp slot
+  cgen(e₂, nt + 4)        # next slot
+  lw t1, -nt(fp)          # reload e₁
+  add a0, t1, a0
+</code></pre><p>Temps at fixed negative offsets from fp. <strong>No sp adjustment needed.</strong></p>
+<p>Revised AR size = <strong>(2 + n + NT(e))</strong> words.</p>
+<hr>
+<h2 id="13-object-layout-oo-code-generation">13. Object Layout (OO Code Generation) </h2>
+<h3 id="chocopy-object-layout">ChocoPy Object Layout </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>Offset 0:   Class Tag        (identifies the class)
+Offset 4:   Object Size      (in words)
+Offset 8:   Dispatch Pointer (→ dispatch table)
+Offset 12:  Attribute 1
+Offset 16:  Attribute 2
+...
+</code></pre><h3 id="subclass-layout-rule-prefix-rule">Subclass Layout Rule (Prefix Rule) </h3>
+<p>Subclass appends new attributes <strong>after</strong> inherited ones → inherited attribute offsets unchanged.</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>class A: a, d       → [Atag|5|*|a|d]
+class B(A): a, d, b → [Btag|6|*|a|d|b]      a always at offset 12
+class C(A): a, d, c → [Ctag|6|*|a|d|c]      d always at offset 16
+</code></pre><p>This ensures parent class methods work on subclass objects.</p>
+<hr>
+<h2 id="14-dynamic-dispatch-dispatch-tables">14. Dynamic Dispatch (Dispatch Tables) </h2>
+<p>Each class has a <strong>dispatch table</strong> = array of method entry points.</p>
+<p><strong>Key rule</strong>: method <code>f</code> has the <strong>same offset</strong> in the dispatch table of a class and all its subclasses.</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>         A       B       C
+Offset
+  0      fA      fB      fA      ← f (B overrides, C inherits)
+  4              g       h       ← new methods appended
+</code></pre><h3 id="calling-ef">Calling <code>e.f()</code> </h3>
+<ol>
+<li>Evaluate <code>e</code> → object <code>x</code></li>
+<li>Read <code>x</code>'s dispatch pointer → table <code>D</code></li>
+<li>Call <code>D[Offset_f](x)</code> where <code>self</code> = <code>x</code></li>
+</ol>
+<p><code>self</code> is passed as the <strong>first argument</strong> to all methods.</p>
+<hr>
+<h2 id="15-typing-derivation-trees-how-to-build">15. Typing Derivation Trees (How to Build) </h2>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Identify O (type environment) at that point</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Start from leaves: constants → [Int]/[Str]/[Bool], variables → [Var] lookup O</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Combine upward: each node = one inference rule</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Check subtyping where needed (assignments, function args)</td>
+</tr>
+</tbody>
+</table>
+<p>Two formats (both accepted on exam):</p>
+<ul>
+<li><strong>Numbered list</strong>: (1) O ⊢ 0:int [Int], (2) int ≤ int [Refl], ...</li>
+<li><strong>Tree</strong>: hypotheses above the line, conclusion below</li>
+</ul>
+<hr>
+<h2 id="quick-reference-exam-traps">Quick Reference: Exam Traps </h2>
+<table>
+<thead>
+<tr>
+<th>Trap</th>
+<th>Watch out for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Subtyping direction</td>
+<td><code>T_arg ≤ T_param</code> (not the other way!)</td>
+</tr>
+<tr>
+<td>None assignment</td>
+<td>Cannot assign None to int/str/bool</td>
+</tr>
+<tr>
+<td>[] assignment</td>
+<td>Can only assign to list-type variables</td>
+</tr>
+<tr>
+<td>Scope of method params</td>
+<td>self must have type of enclosing class</td>
+</tr>
+<tr>
+<td>Override rules</td>
+<td>Same signature required (except self type)</td>
+</tr>
+<tr>
+<td>cgen stack invariant</td>
+<td>Stack must be preserved after evaluating any expression</td>
+</tr>
+<tr>
+<td>Naive register optimization</td>
+<td>Fails for nested expressions</td>
+</tr>
+<tr>
+<td>AR parameter order</td>
+<td>Args pushed in <strong>reverse</strong> order</td>
+</tr>
+<tr>
+<td>Variable access</td>
+<td>Use fp + offset (not sp)</td>
+</tr>
+<tr>
+<td>Dispatch table offset</td>
+<td>Same method = same offset across class hierarchy</td>
+</tr>
+<tr>
+<td>NT(constant) = 0</td>
+<td>Constants don't need temp slots</td>
+</tr>
+<tr>
+<td>Unique labels</td>
+<td>Each if/while needs unique branch labels</td>
+</tr>
+</tbody>
+</table>
+
+      </div>
+      
+      
+    
+    
+    
+    
+    
+    
+  
+    </body></html>

@@ -56,7 +56,6 @@ Learning/
 ```markdown
 # Lecture X: [标题]
 
-> 日期: YYYY-MM-DD | 难度: ⭐⭐⭐ | 状态: 学习中/已完成/需复习
 
 ## 概要 Summary
 一句话概括本节内容

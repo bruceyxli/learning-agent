@@ -1,5 +1,5 @@
 {
-  "buildCommand": "cd site && npm install && npm run build",
-  "outputDirectory": "site/dist",
-  "framework": "vite"
+  "buildCommand": "bash site/build.sh",
+  "outputDirectory": "site/public",
+  "framework": null
 }

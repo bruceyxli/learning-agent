@@ -15,3 +15,13 @@ nul
 # Unprocessed raw files
 **/unprocessed/
 .vercel
+
+# Quartz build artifacts (content is copied at build time)
+site/content/
+site/public/
+site/node_modules/
+site/.quartz-cache/
+
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json

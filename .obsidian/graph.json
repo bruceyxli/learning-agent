@@ -1,0 +1,36 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:Neuroscience61",
+      "color": { "a": 1, "rgb": 5431244 }
+    },
+    {
+      "query": "path:CS186",
+      "color": { "a": 1, "rgb": 14701138 }
+    },
+    {
+      "query": "path:CS164",
+      "color": { "a": 1, "rgb": 2271980 }
+    },
+    {
+      "query": "tag:#concept",
+      "color": { "a": 1, "rgb": 10066329 }
+    }
+  ],
+  "collapse-display": false,
+  "lineSizeMultiplier": 1,
+  "nodeSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 1
+}

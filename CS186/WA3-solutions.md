@@ -270,7 +270,7 @@ Each element is independently type-checked, and the tuple type is the product of
 ### (b) Tuple indexing
 
 ```
- O |- e : (T_1, T_2, ..., T_k)    i is an integer literal    0 <= i < k
+ O |- e : (T_1, T_2, ..., T_k)   HOW     0 <= i < k
  ──────────────────────────────────────────────────────────────────────────  [TupleIndex]
                             O |- e[i] : T_{i+1}
 ```
