@@ -1,4 +1,5 @@
 ---
+title: Learning Notes
 tags: [MOC]
 aliases: [Home, Index]
 ---
