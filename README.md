@@ -1,18 +1,14 @@
-# Learning
+# Learning Agent
 
-Personal study notes and course materials.
-
-## Courses
-
-- **CS186** - Introduction to Database Systems
-- **CS164** - Programming Languages and Compilers
-- **Neuroscience61** - Introduction to Neuroscience
+Personal knowledge management system — course learning, paper reading, and daily tracking.
 
 ## Structure
 
-Each course folder contains:
+```
+subagents/       # Skill definitions by domain (tutor, research, tracking)
+notes/           # All content + config (separate private repo)
+workflows/       # Composable pipelines
+templates/       # Output templates
+```
 
-- `notes/` - Lecture notes
-- `materials/` - Slides, transcripts, and readings
-- `code/` - Code examples and exercises
-- `quizzes/` - Review quizzes
+See `CLAUDE.md` for the full agent architecture.

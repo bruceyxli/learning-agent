@@ -12,16 +12,8 @@ desktop.ini
 *~
 nul
 
-# Unprocessed raw files
-**/unprocessed/
-.vercel
-
-# Quartz build artifacts (content is copied at build time)
-site/content/
-site/public/
-site/node_modules/
-site/.quartz-cache/
+# Private content — separate private repo
+notes/
 
 # Obsidian
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
+**/.obsidian/
